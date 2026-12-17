@@ -1,0 +1,2629 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>শুভ বিবাহ — আদিত্য ও তৃষিতা</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Bengali Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              900: '#3D020D',
+              800: '#540815',
+              700: '#6E0D1E',
+              600: '#8A1527',
+            },
+            ivory: {
+              50: '#FFFEFA',
+              100: '#FAF5EA',
+              200: '#F4ECE0',
+              300: '#EBDDC7',
+            },
+            gold: {
+              light: '#F5E08A',
+              DEFAULT: '#D4AF37',
+              dark: '#AA820A',
+            }
+          },
+          fontFamily: {
+            galada: ['Galada', 'cursive'],
+            hind: ['"Hind Siliguri"', 'sans-serif'],
+            serifBn: ['"Noto Serif Bengali"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    /* কাস্টম ঐতিহ্যবাহী স্ক্রোলবার */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF5EA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8A1527;
+      border-radius: 4px;
+    }
+
+    /* আলপনা বর্ডার ও প্যাটার্ন */
+    .alpana-pattern-top {
+      background-image: radial-gradient(#D4AF37 1px, transparent 1px), radial-gradient(#D4AF37 1px, #6E0D1E 1px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 10px;
+      opacity: 0.12;
+    }
+
+    /* ঐতিহ্যবাহী আলপনা বোতাম পালস ইফেক্ট */
+    .alpana-btn {
+      position: relative;
+      transition: all 0.3s ease;
+      background: linear-gradient(135deg, #6E0D1E 0%, #8A1527 50%, #540815 100%);
+      box-shadow: 0 8px 20px rgba(110, 13, 30, 0.35), inset 0 0 10px rgba(212, 175, 55, 0.3);
+    }
+    .alpana-btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 28px rgba(110, 13, 30, 0.5), inset 0 0 15px rgba(212, 175, 55, 0.5);
+    }
+    /* Button click instruction */
+    .button-hint {
+        font-family: 'Hind Siliguri', sans-serif;
+        color: #8A1527;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 9px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        animation: hintPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes hintPulse {
+        0%, 100% {
+            opacity: 0.75;
+        }
+        50% {
+            opacity: 1;
+        }
+    }
+
+    /* Animated hand icon */
+    .click-hand {
+        display: inline-block;
+        animation: handClick 1.2s ease-in-out infinite;
+    }
+
+    @keyframes handClick {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(4px);
+        }
+    }
+
+    /* Button attention animation */
+    .alpana-btn {
+        animation: buttonGlow 2.5s ease-in-out infinite;
+    }
+
+    @keyframes buttonGlow {
+        0%, 100% {
+            box-shadow: 0 8px 20px rgba(110,13,30,0.30),
+                        inset 0 0 10px rgba(212,175,55,0.3);
+        }
+        50% {
+            box-shadow: 0 10px 27px rgba(110,13,30,0.48),
+                        inset 0 0 15px rgba(212,175,55,0.5);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .button-hint,
+        .click-hand,
+        .alpana-btn {
+            animation: none;
+        }
+    }
+
+    /* আলপনা কোনা অলঙ্করণ */
+    .corner-decor {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+    }
+    .corner-tl { top: 4px; left: 4px; border-top: 2px solid #D4AF37; border-left: 2px solid #D4AF37; }
+    .corner-tr { top: 4px; right: 4px; border-top: 2px solid #D4AF37; border-right: 2px solid #D4AF37; }
+    .corner-bl { bottom: 4px; left: 4px; border-bottom: 2px solid #D4AF37; border-left: 2px solid #D4AF37; }
+    .corner-br { bottom: 4px; right: 4px; border-bottom: 2px solid #D4AF37; border-right: 2px solid #D4AF37; }
+
+    /* ঝাড়লণ্ঠন এবং আলোর মৃদু দুলুনি অ্যানিমেশন */
+    @keyframes gentleSway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+    .lantern-sway {
+      transform-origin: top center;
+      animation: gentleSway 4s ease-in-out infinite;
+    }
+
+    /* প্রদীপের শিখা কম্পন */
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.95; }
+      50% { transform: scale(1.1) rotate(1deg); opacity: 1; }
+    }
+    .flame-anim {
+      transform-origin: bottom center;
+      animation: flameFlicker 1.8s ease-in-out infinite;
+    }
+
+    /* Traditional Bangali Alpana & Mandala Motif */
+    .bengali-mandala-bg {
+      background-image: 
+          radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 60%),
+          radial-gradient(circle, #d4af37 1px, transparent 1px);
+      background-size: 100% 100%, 28px 28px;
+    }
+
+    /* Realistic Curtain Sway Animation */
+    @keyframes curtainSwayLeftRealistic {
+      0%, 100% { transform: rotate(0deg) skewX(0deg); }
+      50% { transform: rotate(1.2deg) skewX(0.6deg); }
+    }
+
+    @keyframes curtainSwayRightRealistic {
+      0%, 100% { transform: rotate(0deg) skewX(0deg); }
+      50% { transform: rotate(-1.2deg) skewX(-0.6deg); }
+    }
+
+    .curtain-sway-left {
+      transform-origin: top left;
+      animation: curtainSwayLeftRealistic 6s ease-in-out infinite;
+    }
+
+    .curtain-sway-right {
+      transform-origin: top right;
+      animation: curtainSwayRightRealistic 6.5s ease-in-out infinite;
+    }
+
+    /* Tassel / Jhumka Swing */
+    @keyframes jhumkaSwing {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(4deg); }
+    }
+    .jhumka-anim {
+      transform-origin: top center;
+      animation: jhumkaSwing 4s ease-in-out infinite;
+    }
+
+    /* Batashe jhore pora Golaper Papri (Floating Rose Petals) */
+    @keyframes petalFall {
+      0% {
+        transform: translateY(-20px) rotate(0deg) translateX(0);
+        opacity: 0;
+      }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% {
+        transform: translateY(650px) rotate(360deg) translateX(40px);
+        opacity: 0;
+      }
+    }
+
+    .petal {
+      position: absolute;
+      background: radial-gradient(circle at 30% 30%, #ff4d6d, #b5179e, #6e0d1e);
+      border-radius: 50% 0 50% 50%;
+      pointer-events: none;
+      z-index: 22;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+    }
+    .petal-1 { width: 12px; height: 16px; left: 18%; animation: petalFall 9s linear infinite; animation-delay: 0s; }
+    .petal-2 { width: 10px; height: 14px; left: 36%; animation: petalFall 11s linear infinite; animation-delay: 2.5s; }
+    .petal-3 { width: 14px; height: 18px; left: 54%; animation: petalFall 8s linear infinite; animation-delay: 1.2s; }
+    .petal-4 { width: 10px; height: 13px; left: 72%; animation: petalFall 10s linear infinite; animation-delay: 4s; }
+    .petal-5 { width: 13px; height: 17px; left: 82%; animation: petalFall 12s linear infinite; animation-delay: 3s; }
+
+    /* Glitter Text */
+    .bengali-glitter-text {
+      background: linear-gradient(90deg, #d4af37 0%, #fff6d1 25%, #ffd700 50%, #fffbe6 75%, #d4af37 100%);
+      background-size: 200% auto;
+      color: transparent;
+      -webkit-background-clip: text;
+      background-clip: text;
+      animation: glitterShimmer 3s linear infinite;
+      text-shadow: 0 0 12px rgba(255, 215, 0, 0.35);
+      font-weight: 700;
+    }
+    @keyframes glitterShimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* ================= MEMORY YEAR CARDS ================= */
+    .memory-year-card {
+      width: 100%;
+      text-align: center;
+      border: 1px solid rgba(170,130,10,0.35);
+      border-radius: 18px;
+      padding: 8px;
+      background: linear-gradient(145deg, #fffefa, #f4ece0);
+      box-shadow: 0 8px 22px rgba(61,2,13,0.10);
+      transition: all .4s ease;
+      cursor: pointer;
+    }
+
+    .memory-year-card:hover {
+      transform: translateY(-7px);
+      border-color: #D4AF37;
+      box-shadow: 0 18px 35px rgba(61,2,13,0.20);
+    }
+
+    .memory-cover {
+      height: 260px;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      background: #540815;
+    }
+
+    .memory-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .8s ease;
+    }
+
+    .memory-year-card:hover .memory-cover img {
+      transform: scale(1.1);
+    }
+
+    .memory-cover-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(35,2,8,.95),
+        rgba(61,2,13,.10) 75%
+      );
+    }
+
+    .memory-year-content {
+      position: absolute;
+      bottom: 18px;
+      left: 6px;
+      right: 6px;
+      color: #fff;
+    }
+
+    .memory-year-content span {
+      color: #F5E08A;
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    .memory-year-content h3 {
+      font-family: 'Galada', cursive;
+      font-size: 34px;
+      color: #F5E08A;
+      margin: 4px 0 0;
+      line-height: 1.1;
+    }
+
+    .memory-year-content p {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 13px;
+      color: #fff;
+    }
+
+    /* ======================== MEMORY POPUP ======================== */
+    .memory-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9998;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(20, 2, 6, 0.85);
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.35s ease, visibility 0.35s ease, backdrop-filter 0.35s ease;
+    }
+
+    .memory-modal.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .memory-modal-card {
+      width: 100%;
+      max-width: 980px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: radial-gradient(circle at top, rgba(170,130,10,.12), transparent 45%), #FAF5EA;
+      border: 2px solid #D4AF37;
+      border-radius: 20px;
+      padding: 24px;
+      transform: translateY(30px) scale(0.95);
+      opacity: 0;
+      transition: transform 0.4s cubic-bezier(.2,.8,.2,1), opacity 0.35s ease;
+      box-shadow: 0 25px 70px rgba(0,0,0,0.6);
+    }
+
+    .memory-modal.active .memory-modal-card {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    .memory-modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .memory-small-title {
+      color: #a67c35;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      font-weight: 700;
+    }
+
+    .memory-modal-header h2 {
+      color: #540815;
+      font-size: 36px;
+      margin: 2px 0;
+      line-height: 1.1;
+    }
+
+    .memory-modal-header p {
+      color: #78675d;
+      font-size: 13px;
+    }
+
+    .memory-close-btn {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border: 1px solid #D4AF37;
+      border-radius: 50%;
+      background: #540815;
+      color: #F5E08A;
+      font-size: 26px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .memory-close-btn:hover {
+      background: #AA820A;
+      color: white;
+      transform: rotate(90deg);
+    }
+
+    .memory-gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+      margin: 18px 0;
+    }
+
+    /* ======================== IMAGE GRID ======================== */
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .memory-gallery-item {
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 2px solid #fff;
+      outline: 1px solid rgba(170,130,10,0.4);
+      cursor: pointer;
+      opacity: 0;
+      animation: memoryImageIn 0.5s ease forwards;
+    }
+
+    .memory-gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .memory-gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .memory-image-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #F5E08A;
+      font-size: 28px;
+      background: rgba(61, 2, 13, 0.35);
+      opacity: 0;
+      transition: 0.3s;
+    }
+
+    .memory-gallery-item:hover .memory-image-overlay {
+      opacity: 1;
+    }
+
+    @keyframes memoryImageIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .memory-modal-footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      color: #AA820A;
+      margin-top: 20px;
+      font-size: 13px;
+    }
+
+    /* ======================== LIGHTBOX ======================== */
+    .memory-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: rgba(12, 2, 4, 0.95);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: 0.3s ease;
+    }
+
+    .memory-lightbox.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-content {
+      text-align: center;
+      max-width: 92%;
+      max-height: 85vh;
+    }
+
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border: 2px solid #D4AF37;
+      border-radius: 10px;
+      box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+      transition: opacity 0.2s ease;
+    }
+
+    .lightbox-content p {
+      color: #F5E08A;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next {
+      position: absolute;
+      color: #F5E08A;
+      cursor: pointer;
+      transition: 0.3s;
+      background: rgba(84, 8, 21, 0.75);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close {
+      top: 16px;
+      right: 16px;
+      width: 42px;
+      height: 42px;
+      font-size: 28px;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+    }
+
+    .lightbox-prev { left: 12px; }
+    .lightbox-next { right: 12px; }
+
+    .lightbox-close:hover,
+    .lightbox-prev:hover,
+    .lightbox-next:hover {
+      background: #AA820A;
+      color: #fff;
+    }
+
+    /* ======================== MOBILE RESPONSIVE ======================== */
+    @media (max-width: 640px) {
+      .memory-cover { height: 195px; }
+      .memory-year-content h3 { font-size: 28px; }
+      .memory-year-content p { font-size: 12px; }
+      .memory-modal { padding: 10px; }
+      .memory-modal-card { padding: 16px; max-height: 90vh; }
+      .memory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .memory-gallery-item { height: 145px; }
+      .memory-modal-header h2 { font-size: 28px; }
+      .lightbox-prev { left: 6px; width: 34px; height: 34px; font-size: 16px; }
+      .lightbox-next { right: 6px; width: 34px; height: 34px; font-size: 16px; }
+    }
+
+    /* ================= FULL SCREEN HERO ================= */
+
+    .hero-section {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    /* Hero content positioning */
+    .hero-content {
+        position: relative;
+        z-index: 10;
+        width: 100%;
+        margin: auto 0;
+        padding: 35px 12px 65px;
+    }
+
+    /* Bottom decorative arch */
+    .hero-bottom-arch {
+        position: absolute;
+        bottom: 53px;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        opacity: 0.85;
+        pointer-events: none;
+    }
+
+    /* Scroll Indicator */
+    .hero-scroll-indicator {
+        position: absolute;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 30;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        text-decoration: none;
+        color: #F5E08A;
+        cursor: pointer;
+    }
+
+    .hero-scroll-indicator span {
+        font-size: 10px;
+        font-family: 'Hind Siliguri', sans-serif;
+        letter-spacing: 1px;
+        white-space: nowrap;
+    }
+
+    .scroll-arrow {
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: scrollBounce 1.5s ease-in-out infinite;
+    }
+
+    .scroll-arrow svg {
+        width: 25px;
+        height: 25px;
+        filter: drop-shadow(0 2px 5px rgba(212,175,55,0.5));
+    }
+
+    @keyframes scrollBounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(7px);
+        }
+    }
+
+    /* Small mobile screens */
+    @media (max-width: 480px) {
+        .hero-content {
+            padding: 25px 12px 65px;
+        }
+
+        .hero-scroll-indicator span {
+            font-size: 9px;
+        }
+    }
+
+    /* Landscape mobile */
+    /* @media (max-height: 500px) and (orientation: landscape) {
+        .hero-section {
+            min-height: 100svh;
+        }
+
+        .hero-content {
+            padding: 15px 12px 55px;
+        }
+
+        .hero-scroll-indicator {
+            bottom: 5px;
+        }
+
+        .hero-bottom-arch {
+            display: none;
+        }
+    } */
+
+    /* Alpana Arch - All Devices */
+    .hero-bottom-arch {
+        position: absolute;
+        bottom: 48px;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        opacity: 0.85;
+        pointer-events: none;
+        z-index: 20;
+    }
+
+    /* Scroll Icon */
+    .hero-scroll-indicator {
+        bottom: 8px;
+        z-index: 30;
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+        .hero-bottom-arch {
+            display: flex;
+            bottom: 48px;
+        }
+    }
+
+    /* Landscape Mobile */
+    @media (max-height: 500px) and (orientation: landscape) {
+        .hero-section {
+            min-height: 100svh;
+        }
+
+        .hero-content {
+            padding: 15px 12px 65px;
+        }
+
+        .hero-bottom-arch {
+            display: flex;
+            bottom: 42px;
+        }
+
+        .hero-scroll-indicator {
+            bottom: 2px;
+        }
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+        .scroll-arrow {
+            animation: none;
+        }
+    }
+
+
+
+    /* ================= HERO MOBILE BOTTOM DESIGN ================= */
+
+    .hero-section {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        overflow: hidden;
+    }
+
+    /* Content spacing for mobile */
+    /* .hero-content {
+        width: 100%;
+        margin: auto 0;
+        padding: 25px 12px 125px;
+        position: relative;
+        z-index: 10;
+    } */
+    .hero-content {
+        width: 100%;
+        margin: auto 0;
+        padding: 25px 12px 65px;
+        position: relative;
+        z-index: 10;
+    }
+
+    /* Hide both on desktop */
+    /* .hero-bottom-arch,
+    .hero-scroll-indicator {
+        display: none;
+    } */
+
+    .hero-bottom-arch{
+        display: none;
+    }
+
+    /* Show only on mobile and small tablets */
+    @media (max-width: 768px) {
+
+        .hero-content {
+            padding: 25px 12px 135px;
+        }
+
+        /* Alpana Arch */
+        .hero-bottom-arch {
+            display: flex;
+            position: absolute;
+            bottom: 55px;
+            left: 0;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            z-index: 20;
+            pointer-events: none;
+        }
+
+        .hero-bottom-arch svg {
+            width: 76px;
+            height: 20px;
+        }
+
+        /* Scroll Indicator */
+        .hero-scroll-indicator {
+            display: flex;
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 30;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            color: #F5E08A;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .hero-scroll-indicator span {
+            font-size: 10px;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        .scroll-arrow {
+            width: 27px;
+            height: 27px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: scrollBounce 1.5s ease-in-out infinite;
+        }
+
+        .scroll-arrow svg {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    /* Small mobile screens */
+    @media (max-width: 380px) {
+        .hero-content {
+            padding-left: 8px;
+            padding-right: 8px;
+            padding-bottom: 140px;
+        }
+
+        .hero-bottom-arch {
+            bottom: 55px;
+        }
+    }
+
+    /* Landscape mobile */
+    @media (max-height: 500px) and (orientation: landscape) and (max-width: 768px) {
+        .hero-content {
+            padding-top: 12px;
+            padding-bottom: 105px;
+        }
+
+        .hero-bottom-arch {
+            bottom: 43px;
+        }
+
+        .hero-scroll-indicator {
+            bottom: 2px;
+        }
+    }
+
+    @keyframes scrollBounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(6px);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .scroll-arrow {
+            animation: none;
+        }
+    }
+
+
+
+    /* =================================
+      BENGALI WEDDING HERO ANIMATIONS
+    ================================= */
+
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    /* Animation layer */
+    .bengali-wedding-effects {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Alpana */
+    .alpana-decoration {
+      position: absolute;
+      width: clamp(110px, 18vw, 230px);
+      opacity: 0;
+      animation: alpanaReveal 2.5s ease forwards,
+                alpanaGlow 5s ease-in-out 2.5s infinite;
+    }
+
+    .alpana-decoration svg {
+      width: 100%;
+      stroke: #e8bd75;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 0 5px rgba(255, 190, 90, .3));
+    }
+
+    .alpana-left {
+      left: -65px;
+      top: 38%;
+      transform: rotate(-20deg);
+    }
+
+    .alpana-right {
+      right: -65px;
+      top: 38%;
+      transform: rotate(20deg);
+    }
+
+    @keyframes alpanaReveal {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: .55;
+      }
+    }
+
+    @keyframes alpanaGlow {
+      0%, 100% { opacity: .35; }
+      50% { opacity: .7; }
+    }
+
+    /* Falling flower petals */
+    .petals-container {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .hero-petal {
+      position: absolute;
+      top: -30px;
+      width: 12px;
+      height: 18px;
+      border-radius: 80% 10% 80% 10%;
+      opacity: .8;
+      animation: petalFall linear infinite;
+      box-shadow: 0 0 5px rgba(255, 180, 150, .2);
+    }
+
+    @keyframes petalFall {
+      0% {
+        transform: translate3d(0, -30px, 0) rotate(0deg);
+      }
+      25% {
+        transform: translate3d(35px, 25vh, 0) rotate(100deg);
+      }
+      50% {
+        transform: translate3d(-20px, 50vh, 0) rotate(200deg);
+      }
+      75% {
+        transform: translate3d(30px, 75vh, 0) rotate(280deg);
+      }
+      100% {
+        transform: translate3d(-15px, 110vh, 0) rotate(360deg);
+      }
+    }
+
+    /* Dhunuchi smoke */
+    .dhunuchi-smoke {
+      position: absolute;
+      bottom: 4%;
+      width: 100px;
+      height: 170px;
+      opacity: .45;
+    }
+
+    .smoke-left {
+      left: 2%;
+    }
+
+    .smoke-right {
+      right: 2%;
+    }
+
+    .dhunuchi-smoke span {
+      position: absolute;
+      bottom: 0;
+      left: 40%;
+      width: 25px;
+      height: 65px;
+      border-radius: 50%;
+      border-left: 3px solid rgba(255, 230, 205, .5);
+      filter: blur(5px);
+      animation: smokeRise 4s ease-in-out infinite;
+    }
+
+    .dhunuchi-smoke span:nth-child(2) {
+      left: 55%;
+      height: 90px;
+      animation-delay: 1.2s;
+    }
+
+    .dhunuchi-smoke span:nth-child(3) {
+      left: 25%;
+      height: 75px;
+      animation-delay: 2s;
+    }
+
+    @keyframes smokeRise {
+      0% {
+        transform: translate(0, 0) scale(.7) rotate(-10deg);
+        opacity: 0;
+      }
+      40% {
+        opacity: .8;
+      }
+      100% {
+        transform: translate(25px, -130px) scale(1.6) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+      .alpana-decoration {
+        width: 125px;
+      }
+
+      .alpana-left {
+        left: -75px;
+        top: 40%;
+      }
+
+      .alpana-right {
+        right: -75px;
+        top: 40%;
+      }
+
+      .dhunuchi-smoke {
+        width: 65px;
+        height: 110px;
+        bottom: 8%;
+      }
+
+      .hero-petal {
+        width: 9px;
+        height: 13px;
+      }
+    }
+
+    /* Small screen performance */
+    @media (prefers-reduced-motion: reduce) {
+      .alpana-decoration,
+      .hero-petal,
+      .dhunuchi-smoke span {
+        animation: none !important;
+      }
+
+      .alpana-decoration {
+        opacity: .45;
+      }
+    }
+
+
+
+
+    /* Flying Butterflies */
+    .butterflies-container {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .hero-butterfly {
+      position: absolute;
+      bottom: -40px;
+      width: 24px;
+      height: 24px;
+      opacity: 0.85;
+      animation: butterflyFly linear infinite;
+      filter: drop-shadow(0 0 6px rgba(245, 224, 138, 0.45));
+    }
+
+    .butterfly-wings {
+      width: 100%;
+      height: 100%;
+      display: block;
+      transform-origin: center center;
+      animation: wingFlap 0.35s ease-in-out infinite alternate;
+    }
+
+    @keyframes wingFlap {
+      0% {
+        transform: scaleX(1) rotate(0deg);
+      }
+      100% {
+        transform: scaleX(0.28) rotate(4deg);
+      }
+    }
+
+    @keyframes butterflyFly {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(10deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.9;
+      }
+      25% {
+        transform: translate3d(45px, -25vh, 0) rotate(-12deg);
+      }
+      50% {
+        transform: translate3d(-35px, -55vh, 0) rotate(15deg);
+      }
+      75% {
+        transform: translate3d(40px, -85vh, 0) rotate(-10deg);
+      }
+      90% {
+        opacity: 0.9;
+      }
+      100% {
+        transform: translate3d(-20px, -115vh, 0) rotate(8deg);
+        opacity: 0;
+      }
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+      .hero-butterfly {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-butterfly,
+      .butterfly-wings {
+        animation: none !important;
+      }
+    }
+
+
+
+    /* Traditional Kalagach, Ghot, Daab & Aampata Decoration */
+    .wedding-side-decor {
+      position: absolute;
+      bottom: 0;
+      width: clamp(95px, 16vw, 195px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 3;
+      animation: decorReveal 2s ease forwards, decorGlow 5s ease-in-out 2s infinite;
+      filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.25));
+    }
+
+    .wedding-side-decor svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .decor-left {
+      left: 0;
+    }
+
+    .decor-right {
+      right: 0;
+      transform: scaleX(-1); /* ডানপাশে মিরর করে বসাবে */
+    }
+
+    @keyframes decorReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 0.92;
+        transform: translateY(0);
+      }
+    }
+
+    /* ডানপাশের জন্য আলাদা অ্যানিমেশন যাতে scaleX(-1) বজায় থাকে */
+    .decor-right {
+      animation: decorRevealRight 2s ease forwards, decorGlow 5s ease-in-out 2s infinite;
+    }
+
+    @keyframes decorRevealRight {
+      from {
+        opacity: 0;
+        transform: scaleX(-1) translateY(18px);
+      }
+      to {
+        opacity: 0.92;
+        transform: scaleX(-1) translateY(0);
+      }
+    }
+
+    @keyframes decorGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+      .wedding-side-decor {
+        width: 82px;
+        bottom: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wedding-side-decor,
+      .decor-right {
+        animation: none !important;
+        opacity: 0.9;
+      }
+    }
+
+
+    .butterfly-wings {
+      width: 100%;
+      height: 100%;
+      display: block;
+      transform-origin: center center;
+      animation: wingFlap 0.75s ease-in-out infinite alternate;
+    }
+
+    /* Dui dike urar animation */
+    @keyframes butterflyFly {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(10deg);
+        opacity: 0;
+      }
+      10% { opacity: 0.9; }
+      25% { transform: translate3d(60px, -25vh, 0) rotate(-12deg); }
+      50% { transform: translate3d(-45px, -55vh, 0) rotate(15deg); }
+      75% { transform: translate3d(55px, -85vh, 0) rotate(-10deg); }
+      90% { opacity: 0.9; }
+      100% {
+        transform: translate3d(-30px, -115vh, 0) rotate(8deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes butterflyFlyReverse {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(-10deg);
+        opacity: 0;
+      }
+      10% { opacity: 0.9; }
+      25% { transform: translate3d(-60px, -25vh, 0) rotate(12deg); }
+      50% { transform: translate3d(45px, -55vh, 0) rotate(-15deg); }
+      75% { transform: translate3d(-55px, -85vh, 0) rotate(10deg); }
+      90% { opacity: 0.9; }
+      100% {
+        transform: translate3d(30px, -115vh, 0) rotate(-8deg);
+        opacity: 0;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body class="bg-ivory-100 text-[#2C1810] font-hind antialiased selection:bg-gold selection:text-maroon-900">
+
+    <!-- ======================== ১. হিরো সেকশন (HERO BANNER) ======================== -->
+    <!-- <header class="relative bg-gradient-to-b from-maroon-900 via-maroon-800 to-maroon-900 text-white min-h-[88vh] sm:min-h-[92vh] flex flex-col justify-between items-center text-center px-3 sm:px-6 py-6 sm:py-8 overflow-hidden shadow-2xl border-b-4 border-gold"> -->
+    <header class="hero-section bg-gradient-to-b from-maroon-900 via-maroon-800 to-maroon-900 text-white px-3 sm:px-6 py-6 sm:py-8 shadow-2xl border-b-4 border-gold">
+
+        <!-- ব্যাকগ্রাউন্ড প্যাটার্ন -->
+        <div class="absolute inset-0 alpana-pattern-top pointer-events-none"></div>
+
+        <!-- শীর্ষের ঐতিহ্যবাহী সোনালী ঝালর ও লণ্ঠন -->
+        <div class="w-full max-w-4xl flex justify-between items-start px-1 sm:px-6 relative z-10">
+          <!-- বাম ঝুলন্ত লণ্ঠন -->
+          <div class="lantern-sway flex flex-col items-center shrink-0">
+              <div class="w-0.5 h-10 sm:h-16 bg-gold/70"></div>
+              <div class="w-6 h-8 sm:w-9 sm:h-12 bg-gradient-to-b from-gold via-gold-light to-gold rounded-full shadow-lg border border-gold-light flex items-center justify-center">
+                <span class="w-1.5 h-3 sm:w-2 sm:h-4 bg-white/80 rounded-full blur-[1px]"></span>
+              </div>
+          </div>
+
+          <!-- দ্বিতীয় লণ্ঠন -->
+          <div class="lantern-sway flex flex-col items-center hidden sm:flex" style="animation-delay: -1.5s;">
+              <div class="w-0.5 h-8 bg-gold/60"></div>
+              <div class="w-5 h-8 bg-gold rounded-full shadow"></div>
+          </div>
+          
+          <!-- মধ্যবর্তী শুভ চিহ্ন -->
+          <div class="text-center pt-2 px-1">
+              <div class="text-gold text-xs sm:text-sm tracking-wider sm:tracking-widest flex items-center justify-center gap-1.5 sm:gap-2 flex-wrap">
+                <span>❖</span> <span>卐</span> <span>শ্রী শ্রী প্রজাপতয়ে নমঃ</span> <span>卐</span> <span>❖</span>
+              </div>
+          </div>
+
+          <!-- চতুর্থ লণ্ঠন -->
+          <div class="lantern-sway flex flex-col items-center hidden sm:flex" style="animation-delay: -0.7s;">
+              <div class="w-0.5 h-8 bg-gold/60"></div>
+              <div class="w-5 h-8 bg-gold rounded-full shadow"></div>
+          </div>
+
+          <!-- ডান ঝুলন্ত লণ্ঠন -->
+          <div class="lantern-sway flex flex-col items-center shrink-0" style="animation-delay: -2s;">
+              <div class="w-0.5 h-10 sm:h-16 bg-gold/70"></div>
+              <div class="w-6 h-8 sm:w-9 sm:h-12 bg-gradient-to-b from-gold via-gold-light to-gold rounded-full shadow-lg border border-gold-light flex items-center justify-center">
+                <span class="w-1.5 h-3 sm:w-2 sm:h-4 bg-white/80 rounded-full blur-[1px]"></span>
+              </div>
+          </div>
+        </div>
+
+        <!-- হিরো কনটেন্ট -->
+        <!-- <div class="relative z-10 my-auto py-6 sm:py-8 max-w-2xl px-2 sm:px-4"> -->
+        <div class="hero-content max-w-2xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 sm:gap-3 mb-2">
+              <span class="w-6 sm:w-8 h-px bg-gold"></span>
+              <p class="text-gold font-serifBn tracking-wider text-sm sm:text-lg">শুভ বিবাহ</p>
+              <span class="w-6 sm:w-8 h-px bg-gold"></span>
+          </div>
+
+          <!-- পাত্র ও পাত্রীর নাম -->
+          <h1 class="text-4xl sm:text-6xl md:text-7xl font-galada text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)] my-3 sm:my-4 leading-tight">
+              আদিত্য
+              <span class="block text-xl sm:text-3xl font-serifBn text-gold-light my-1 sm:my-2 pb-2 sm:pb-4 italic">ও</span>
+              তৃষিতা
+          </h1>
+
+          <p class="font-serifBn text-ivory-200 text-xs sm:text-base max-w-md mx-auto leading-relaxed mt-8 mb-6 sm:mb-8 opacity-90 px-2">
+              "তুমি রবে নীরবে হৃদয়ে মম"— দুই হৃদয়ের মেলবন্ধনে ও জীবনের নতুন পথচলায় আপনাদের আন্তরিক আশীর্বাদ ও উপস্থিতি একান্তভাবে কাম্য।
+          </p>
+
+          <!-- তারিখ ব্যাজ -->
+          <div class="inline-flex items-center gap-2 border border-gold/40 bg-maroon-900/60 backdrop-blur-sm px-4 sm:px-6 py-2 sm:py-2.5 rounded-full text-gold-light font-hind text-xs sm:text-base mt-4 mb-4 shadow-inner">
+              <svg class="w-4 h-4 text-gold shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+              </svg>
+              <span>১৪ ই মাঘ, ১৪৩৩ | ২৯ শে জানুয়ারী, ২০২৭</span>
+          </div>
+        </div>
+
+        <!-- Mobile Only Alpana Arch -->
+        <div class="hero-bottom-arch">
+            <svg viewBox="0 0 100 25" fill="#D4AF37">
+                <path d="M50,0 C65,15 80,18 100,20 L100,25 L0,25 L0,20 C20,18 35,15 50,0 Z"/>
+            </svg>
+        </div>
+
+        <!-- Mobile Only Scroll Indicator -->
+        <a href=""
+          class="hero-scroll-indicator"
+          aria-label="Scroll down">
+
+            <span>আরও দেখতে নিচে স্ক্রল করুন</span>
+
+            <div class="scroll-arrow">
+                <svg viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M7 10L12 15L17 10"/>
+                    <path d="M12 3V15"/>
+                </svg>
+            </div>
+        </a>
+
+        <!-- Bengali Wedding Animation Layer -->
+        <div class="bengali-wedding-effects">
+          <!-- Left Side: Realistic Kalagach, Ghot, Daab & Aampata -->
+          <div class="wedding-side-decor decor-left">
+            <svg viewBox="0 0 210 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <!-- কলাপাতার গ্রেডিয়েন্ট -->
+                <linearGradient id="bananaLeafDark" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4A8A1C"/>
+                  <stop offset="50%" stop-color="#2F6B12"/>
+                  <stop offset="100%" stop-color="#1D470A"/>
+                </linearGradient>
+                <linearGradient id="bananaLeafLight" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6CB128"/>
+                  <stop offset="60%" stop-color="#418318"/>
+                  <stop offset="100%" stop-color="#26590D"/>
+                </linearGradient>
+                <!-- কান্ড ও মাঝশিরার গ্রেডিয়েন্ট -->
+                <linearGradient id="bananaStem" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3B6E14"/>
+                  <stop offset="40%" stop-color="#8CCB33"/>
+                  <stop offset="75%" stop-color="#58941E"/>
+                  <stop offset="100%" stop-color="#2C560D"/>
+                </linearGradient>
+                <!-- ঘটের গ্রেডিয়েন্ট -->
+                <linearGradient id="ghotGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#9A7218"/>
+                  <stop offset="45%" stop-color="#F5E08A"/>
+                  <stop offset="100%" stop-color="#AA820A"/>
+                </linearGradient>
+              </defs>
+
+              <!-- কলাগাছ (ছবির মতো ঘন পাতা ও চেরা প্রান্ত সহ) -->
+              <g>
+                <!-- একদম উপরের মাঝের খাড়া পাতা -->
+                <path d="M90 155 C80 105, 76 48, 86 10 C102 34, 114 78, 108 148 Z" fill="url(#bananaLeafDark)"/>
+                <path d="M90 155 C87 102, 85 52, 86 10" stroke="#B7E258" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- উপরের ডানদিকের বড় পাতা (হালকা চেরা সহ) -->
+                <path d="M98 158 C110 95, 132 32, 162 8 C166 36, 162 66, 148 92 L139 90 L145 98 C134 118, 118 140, 102 158 Z" fill="url(#bananaLeafLight)"/>
+                <path d="M98 158 C118 98, 140 44, 162 8" stroke="#C4EB66" stroke-width="2.6" stroke-linecap="round"/>
+
+                <!-- উপরের বামদিকের বড় পাতা -->
+                <path d="M84 158 C58 108, 28 65, 12 36 C38 30, 68 50, 88 92 L82 97 L92 103 C96 122, 92 142, 84 158 Z" fill="url(#bananaLeafLight)"/>
+                <path d="M84 158 C62 110, 38 72, 12 36" stroke="#C4EB66" stroke-width="2.5" stroke-linecap="round"/>
+
+                <!-- মাঝের ডানদিকের লম্বা পাতা -->
+                <path d="M102 175 C128 122, 164 82, 198 68 C186 98, 162 132, 124 162 L117 156 L118 166 C112 172, 106 175, 102 175 Z" fill="url(#bananaLeafDark)"/>
+                <path d="M102 175 C135 128, 168 92, 198 68" stroke="#B7E258" stroke-width="2.4" stroke-linecap="round"/>
+
+                <!-- মাঝের বামদিকের ঝুঁকে থাকা পাতা -->
+                <path d="M80 175 C46 128, 18 112, 2 112 C6 136, 26 164, 58 182 L63 174 L68 184 C74 182, 78 178, 80 175 Z" fill="url(#bananaLeafDark)"/>
+                <path d="M80 175 C48 134, 24 118, 2 112" stroke="#C4EB66" stroke-width="2.4" stroke-linecap="round"/>
+
+                <!-- নিচের ডানদিকের ছোট পাতা -->
+                <path d="M104 205 C128 168, 158 142, 184 134 C178 160, 158 188, 124 204 Z" fill="url(#bananaLeafLight)"/>
+                <path d="M104 205 C132 172, 158 150, 184 134" stroke="#C4EB66" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- নিচের বামদিকের ঝুঁকে থাকা পাতা -->
+                <path d="M78 202 C48 162, 18 150, 4 156 C10 178, 32 198, 68 208 Z" fill="url(#bananaLeafLight)"/>
+                <path d="M78 202 C50 170, 24 158, 4 156" stroke="#C4EB66" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- কলাগাছের মূল কান্ড (Trunk) -->
+                <path d="M82 145 C82 195, 80 250, 74 308 L106 308 C100 250, 102 195, 102 145 Z" fill="url(#bananaStem)"/>
+                <!-- পাশের ডাঁটাগুলো -->
+                <path d="M84 195 C80 235, 76 270, 74 308" stroke="#2D560C" stroke-width="1.5" opacity="0.6"/>
+                <path d="M98 185 C96 230, 98 270, 102 308" stroke="#2D560C" stroke-width="1.5" opacity="0.6"/>
+                <path d="M90 150 L90 308" stroke="#B7E258" stroke-width="1.2" opacity="0.5"/>
+              </g>
+
+              <!-- মাঙ্গলিক ঘট, ডাব ও আমপাতা -->
+              <g transform="translate(116, 208)">
+                <!-- আমপাতা -->
+                <path d="M36 42 C24 22, 6 16, 4 28 C12 38, 24 44, 34 45Z" fill="#2A6B3E" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C48 22, 66 16, 68 28 C60 38, 48 44, 38 45Z" fill="#2A6B3E" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C28 14, 18 4, 24 2 C34 6, 38 22, 36 42Z" fill="#35824C" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C44 14, 54 4, 48 2 C38 6, 34 22, 36 42Z" fill="#35824C" stroke="#D4AF37" stroke-width="1"/>
+
+                <!-- ডাব -->
+                <ellipse cx="36" cy="24" rx="13" ry="15" fill="#4E9F3D" stroke="#F5E08A" stroke-width="1.2"/>
+                <path d="M36 9 C38 11, 39 14, 36 16 C33 14, 34 11, 36 9Z" fill="#F5E08A"/>
+                <path d="M31 20 Q36 24 41 20" stroke="#1E5128" stroke-width="0.8" opacity="0.6"/>
+
+                <!-- ঘটের গলা ও মুখ -->
+                <path d="M23 42 L49 42 L46 52 L26 52 Z" fill="url(#ghotGrad)" stroke="#540815" stroke-width="1"/>
+                <!-- ঘটের মূল বডি -->
+                <ellipse cx="36" cy="74" rx="22" ry="24" fill="url(#ghotGrad)" stroke="#540815" stroke-width="1.2"/>
+                <!-- ঘটে সিঁদুরের ফোঁটা ও দাগ -->
+                <circle cx="36" cy="74" r="3" fill="#B91C1C"/>
+                <path d="M28 65 Q36 70 44 65 M28 84 Q36 79 44 84" stroke="#B91C1C" stroke-width="1.2" opacity="0.8"/>
+                <!-- ঘটের নিচের ভিত্তি -->
+                <path d="M24 96 L48 96 L52 101 L20 101 Z" fill="#9A7218" stroke="#540815" stroke-width="1"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Right Side: Realistic Kalagach, Ghot, Daab & Aampata (Mirrored) -->
+          <div class="wedding-side-decor decor-right">
+            <svg viewBox="0 0 210 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bananaLeafDarkR" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4A8A1C"/>
+                  <stop offset="50%" stop-color="#2F6B12"/>
+                  <stop offset="100%" stop-color="#1D470A"/>
+                </linearGradient>
+                <linearGradient id="bananaLeafLightR" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6CB128"/>
+                  <stop offset="60%" stop-color="#418318"/>
+                  <stop offset="100%" stop-color="#26590D"/>
+                </linearGradient>
+                <linearGradient id="bananaStemR" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3B6E14"/>
+                  <stop offset="40%" stop-color="#8CCB33"/>
+                  <stop offset="75%" stop-color="#58941E"/>
+                  <stop offset="100%" stop-color="#2C560D"/>
+                </linearGradient>
+                <linearGradient id="ghotGradR" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#9A7218"/>
+                  <stop offset="45%" stop-color="#F5E08A"/>
+                  <stop offset="100%" stop-color="#AA820A"/>
+                </linearGradient>
+              </defs>
+
+              <!-- কলাগাছ -->
+              <g>
+                <path d="M90 155 C80 105, 76 48, 86 10 C102 34, 114 78, 108 148 Z" fill="url(#bananaLeafDarkR)"/>
+                <path d="M90 155 C87 102, 85 52, 86 10" stroke="#B7E258" stroke-width="2.2" stroke-linecap="round"/>
+
+                <path d="M98 158 C110 95, 132 32, 162 8 C166 36, 162 66, 148 92 L139 90 L145 98 C134 118, 118 140, 102 158 Z" fill="url(#bananaLeafLightR)"/>
+                <path d="M98 158 C118 98, 140 44, 162 8" stroke="#C4EB66" stroke-width="2.6" stroke-linecap="round"/>
+
+                <path d="M84 158 C58 108, 28 65, 12 36 C38 30, 68 50, 88 92 L82 97 L92 103 C96 122, 92 142, 84 158 Z" fill="url(#bananaLeafLightR)"/>
+                <path d="M84 158 C62 110, 38 72, 12 36" stroke="#C4EB66" stroke-width="2.5" stroke-linecap="round"/>
+
+                <path d="M102 175 C128 122, 164 82, 198 68 C186 98, 162 132, 124 162 L117 156 L118 166 C112 172, 106 175, 102 175 Z" fill="url(#bananaLeafDarkR)"/>
+                <path d="M102 175 C135 128, 168 92, 198 68" stroke="#B7E258" stroke-width="2.4" stroke-linecap="round"/>
+
+                <path d="M80 175 C46 128, 18 112, 2 112 C6 136, 26 164, 58 182 L63 174 L68 184 C74 182, 78 178, 80 175 Z" fill="url(#bananaLeafDarkR)"/>
+                <path d="M80 175 C48 134, 24 118, 2 112" stroke="#C4EB66" stroke-width="2.4" stroke-linecap="round"/>
+
+                <path d="M104 205 C128 168, 158 142, 184 134 C178 160, 158 188, 124 204 Z" fill="url(#bananaLeafLightR)"/>
+                <path d="M104 205 C132 172, 158 150, 184 134" stroke="#C4EB66" stroke-width="2.2" stroke-linecap="round"/>
+
+                <path d="M78 202 C48 162, 18 150, 4 156 C10 178, 32 198, 68 208 Z" fill="url(#bananaLeafLightR)"/>
+                <path d="M78 202 C50 170, 24 158, 4 156" stroke="#C4EB66" stroke-width="2.2" stroke-linecap="round"/>
+
+                <path d="M82 145 C82 195, 80 250, 74 308 L106 308 C100 250, 102 195, 102 145 Z" fill="url(#bananaStemR)"/>
+                <path d="M84 195 C80 235, 76 270, 74 308" stroke="#2D560C" stroke-width="1.5" opacity="0.6"/>
+                <path d="M98 185 C96 230, 98 270, 102 308" stroke="#2D560C" stroke-width="1.5" opacity="0.6"/>
+                <path d="M90 150 L90 308" stroke="#B7E258" stroke-width="1.2" opacity="0.5"/>
+              </g>
+
+              <!-- মাঙ্গলিক ঘট, ডাব ও আমপাতা -->
+              <g transform="translate(116, 208)">
+                <path d="M36 42 C24 22, 6 16, 4 28 C12 38, 24 44, 34 45Z" fill="#2A6B3E" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C48 22, 66 16, 68 28 C60 38, 48 44, 38 45Z" fill="#2A6B3E" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C28 14, 18 4, 24 2 C34 6, 38 22, 36 42Z" fill="#35824C" stroke="#D4AF37" stroke-width="1"/>
+                <path d="M36 42 C44 14, 54 4, 48 2 C38 6, 34 22, 36 42Z" fill="#35824C" stroke="#D4AF37" stroke-width="1"/>
+
+                <ellipse cx="36" cy="24" rx="13" ry="15" fill="#4E9F3D" stroke="#F5E08A" stroke-width="1.2"/>
+                <path d="M36 9 C38 11, 39 14, 36 16 C33 14, 34 11, 36 9Z" fill="#F5E08A"/>
+                <path d="M31 20 Q36 24 41 20" stroke="#1E5128" stroke-width="0.8" opacity="0.6"/>
+
+                <path d="M23 42 L49 42 L46 52 L26 52 Z" fill="url(#ghotGradR)" stroke="#540815" stroke-width="1"/>
+                <ellipse cx="36" cy="74" rx="22" ry="24" fill="url(#ghotGradR)" stroke="#540815" stroke-width="1.2"/>
+                <circle cx="36" cy="74" r="3" fill="#B91C1C"/>
+                <path d="M28 65 Q36 70 44 65 M28 84 Q36 79 44 84" stroke="#B91C1C" stroke-width="1.2" opacity="0.8"/>
+                <path d="M24 96 L48 96 L52 101 L20 101 Z" fill="#9A7218" stroke="#540815" stroke-width="1"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Flying Butterflies -->
+          <div class="butterflies-container" id="heroButterflies"></div>
+        </div>
+
+    </header>
+
+    <!-- ======================== ২. BANGLIANA O PAVITRA YAJNA SECTION (পর্দার ভেতরে লেখা ও ছবি) ======================== -->
+    <section id="BANGLIANA" class="relative bg-[#FAF4E8] pt-20 sm:pt-28 md:pt-32 pb-14 sm:pb-20 overflow-hidden border-b-2 border-gold/40 bengali-mandala-bg flex flex-col justify-center items-center">
+
+      <!-- ================= 1. JHORTE THAKA GOLAPER PAPRI (FLOATING PETALS) ================= -->
+      <div class="petal petal-1"></div>
+      <div class="petal petal-2"></div>
+      <div class="petal petal-3"></div>
+      <div class="petal petal-4"></div>
+      <div class="petal petal-5"></div>
+
+      <!-- 2. TRADITIONAL AAM PATA O GENDA PHOOLER TORAN (FINAL CLEAN VERSION) -->
+      <div class="absolute top-0 left-0 right-0 w-full z-20 pointer-events-none">
+        <svg class="w-full h-14 sm:h-24 md:h-28" viewBox="0 0 1200 130" preserveAspectRatio="none">
+          <defs>
+            <!-- Holud genda phooler gradient -->
+            <radialGradient id="gendaYMain" cx="45%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#FFF066"/>
+              <stop offset="55%" stop-color="#FFC107"/>
+              <stop offset="100%" stop-color="#E67E00"/>
+            </radialGradient>
+            <radialGradient id="gendaYDeep" cx="45%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#FFD54F"/>
+              <stop offset="60%" stop-color="#FF9800"/>
+              <stop offset="100%" stop-color="#C65900"/>
+            </radialGradient>
+
+            <!-- Komla genda phooler gradient -->
+            <radialGradient id="gendaOMain" cx="45%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#FFD180"/>
+              <stop offset="55%" stop-color="#FF8A00"/>
+              <stop offset="100%" stop-color="#D84315"/>
+            </radialGradient>
+            <radialGradient id="gendaODeep" cx="45%" cy="40%" r="55%">
+              <stop offset="0%" stop-color="#FFAB40"/>
+              <stop offset="60%" stop-color="#F57C00"/>
+              <stop offset="100%" stop-color="#BF360C"/>
+            </radialGradient>
+
+            <!-- Aampatar gradient -->
+            <linearGradient id="toranAamPata" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#4A8B2C"/>
+              <stop offset="55%" stop-color="#2E6B1E"/>
+              <stop offset="100%" stop-color="#194210"/>
+            </linearGradient>
+
+            <!-- Halka round, ghono papri-jukto Holud Genda Phool -->
+            <g id="valance-flower-yellow">
+              <circle cx="0" cy="0" r="11.5" fill="url(#gendaYDeep)"/>
+              <path d="M0 -13 C3 -13, 5 -10.5, 4.5 -8.5 C7 -9.5, 9.5 -7.5, 8.5 -5 C11 -5, 13 -2, 11.5 0.5 C13.5 2.5, 12 6, 9.5 6.5 C10 9.5, 7 11.5, 4.5 10.5 C3.5 13, 0 13.5, -2 11.5 C-4.5 13, -8 11.5, -8 8.5 C-11 8.5, -13 5.5, -11.5 3 C-13.5 1, -12.5 -2.5, -10 -3.5 C-11.5 -6, -9.5 -9, -7 -8.5 C-6.5 -11.5, -3.5 -13, -1 -11.5 Z" fill="url(#gendaYMain)"/>
+              <circle cx="0" cy="0" r="8" fill="url(#gendaYDeep)" opacity="0.75"/>
+              <path d="M0 -8.5 C2.5 -8.5, 3.5 -6, 5.5 -6.5 C7 -5, 6 -2.5, 8 -1 C8.5 1.5, 6.5 3, 7 5.5 C5 7, 2.5 6, 1 8 C-1.5 8.5, -3 6.5, -5.5 7 C-7 5, -6 2.5, -8 1 C-8.5 -1.5, -6.5 -3, -7 -5.5 C-5 -7, -2.5 -6, -1 -8 Z" fill="#FFD54F" opacity="0.9"/>
+              <circle cx="0" cy="0" r="3.8" fill="#E67E00" opacity="0.5"/>
+              <circle cx="0" cy="0" r="2.2" fill="#FFF59D" opacity="0.85"/>
+            </g>
+
+            <!-- Halka round, ghono papri-jukto Komla Genda Phool -->
+            <g id="valance-flower-orange">
+              <circle cx="0" cy="0" r="11" fill="url(#gendaODeep)"/>
+              <path d="M0 -12.5 C3 -12.5, 4.5 -10, 4 -8 C6.5 -9, 9 -7, 8 -4.5 C10.5 -4.5, 12.5 -1.8, 11 0.5 C13 2.5, 11.5 5.5, 9 6 C9.5 9, 6.5 11, 4 10 C3 12.5, 0 13, -2 11 C-4 12.5, -7.5 11, -7.5 8 C-10.5 8, -12.5 5, -11 2.8 C-13 0.8, -12 -2.2, -9.5 -3.2 C-11 -5.8, -9 -8.5, -6.5 -8 C-6 -11, -3 -12.5, -1 -11 Z" fill="url(#gendaOMain)"/>
+              <circle cx="0" cy="0" r="7.5" fill="url(#gendaODeep)" opacity="0.75"/>
+              <path d="M0 -8 C2.2 -8, 3.2 -5.8, 5.2 -6.2 C6.5 -4.8, 5.8 -2.2, 7.5 -1 C8 1.2, 6.2 2.8, 6.8 5.2 C4.8 6.5, 2.2 5.8, 1 7.5 C-1.2 8, -2.8 6.2, -5.2 6.8 C-6.5 4.8, -5.8 2.2, -7.5 1 C-8 -1.2, -6.2 -2.8, -6.8 -5.2 C-4.8 -6.5, -2.2 -5.8, -1 -7.5 Z" fill="#FFAB40" opacity="0.9"/>
+              <circle cx="0" cy="0" r="3.5" fill="#BF360C" opacity="0.5"/>
+              <circle cx="0" cy="0" r="2" fill="#FFE082" opacity="0.85"/>
+            </g>
+
+            <!-- Shira-jukto Aampata -->
+            <g id="valance-aam-pata">
+              <path d="M0 0 C-7 10, -8 24, 0 36 C8 24, 7 10, 0 0Z" fill="url(#toranAamPata)" stroke="#14360C" stroke-width="0.6"/>
+              <path d="M0 1 L0 34" stroke="#8BC34A" stroke-width="0.9" opacity="0.85"/>
+              <path d="M0 10 L-4 14 M0 16 L-5 20 M0 22 L-4 26 M0 10 L4 14 M0 16 L5 20 M0 22 L4 26" stroke="#8BC34A" stroke-width="0.5" opacity="0.55"/>
+            </g>
+          </defs>
+
+          <!-- Phooler thik niche jhulonto Aampata -->
+          <g>
+            <use href="#valance-aam-pata" transform="translate(150, 100) scale(1.1)"/>
+            <use href="#valance-aam-pata" transform="translate(450, 102) scale(1.1)"/>
+            <use href="#valance-aam-pata" transform="translate(750, 102) scale(1.1)"/>
+            <use href="#valance-aam-pata" transform="translate(1050, 100) scale(1.1)"/>
+          </g>
+
+          <!-- Holud Genda Phool -->
+          <g>
+            <use href="#valance-flower-yellow" transform="translate(150, 95) scale(1.05)"/>
+            <use href="#valance-flower-yellow" transform="translate(450, 98) scale(1.05)"/>
+            <use href="#valance-flower-yellow" transform="translate(750, 98) scale(1.05)"/>
+            <use href="#valance-flower-yellow" transform="translate(1050, 95) scale(1.05)"/>
+            <use href="#valance-flower-yellow" transform="translate(60, 68) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(240, 68) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(360, 70) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(540, 70) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(660, 70) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(840, 70) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(960, 68) scale(0.85)"/>
+            <use href="#valance-flower-yellow" transform="translate(1140, 68) scale(0.85)"/>
+          </g>
+
+          <!-- Komla Genda Phool -->
+          <g>
+            <use href="#valance-flower-orange" transform="translate(105, 85) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(195, 85) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(405, 88) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(495, 88) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(705, 88) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(795, 88) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(1005, 85) scale(0.95)"/>
+            <use href="#valance-flower-orange" transform="translate(1095, 85) scale(0.95)"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- ================= 3. TOP SCALLOP PORDA (MAROON & ZARI EMBROIDERY) ================= -->
+      <div class="absolute top-0 left-0 right-0 w-full overflow-hidden leading-none z-30 pointer-events-none">
+        <svg class="w-full h-12 sm:h-20 md:h-24 text-maroon-900 sm:drop-shadow-[0_12px_12px_rgba(40,1,8,0.4)]" viewBox="0 0 1200 130" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="goldZariValance" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#AA820A" />
+              <stop offset="25%" stop-color="#F5E08A" />
+              <stop offset="50%" stop-color="#AA820A" />
+              <stop offset="75%" stop-color="#F5E08A" />
+              <stop offset="100%" stop-color="#AA820A" />
+            </linearGradient>
+          </defs>
+          <path d="M0,0 L1200,0 L1200,35 Q1050,125 900,40 Q750,130 600,45 Q450,130 300,40 Q150,125 0,35 Z" fill="#540815"></path>
+          <path d="M0,35 Q150,125 300,40 Q450,130 600,45 Q750,130 900,40 Q1050,125 1200,35" fill="none" stroke="url(#goldZariValance)" stroke-width="5"></path>
+          <path d="M0,28 Q150,118 300,33 Q450,123 600,38 Q750,123 900,33 Q1050,118 1200,28" fill="none" stroke="#F5E08A" stroke-width="1.5" stroke-dasharray="6,4"></path>
+        </svg>
+      </div>
+
+      <!-- ================= 4. REALISTIC LOMBA BAM PORDA (LEFT CURTAIN) ================= -->
+      <div class="curtain-sway-left absolute top-0 left-0 w-12 sm:w-32 md:w-52 lg:w-64 h-[96%] z-25 pointer-events-none drop-shadow-[8px_12px_16px_rgba(30,1,6,0.45)]">
+        <svg class="w-full h-full" viewBox="0 0 240 700" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="maroonVelvetLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2D0108" />
+              <stop offset="20%" stop-color="#540815" />
+              <stop offset="45%" stop-color="#8A1527" />
+              <stop offset="65%" stop-color="#4A0511" />
+              <stop offset="85%" stop-color="#7B1122" />
+              <stop offset="100%" stop-color="#3A020B" />
+            </linearGradient>
+            <linearGradient id="goldZariBorderL" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#996515" />
+              <stop offset="50%" stop-color="#FFDF73" />
+              <stop offset="100%" stop-color="#996515" />
+            </linearGradient>
+          </defs>
+          <path d="M0,0 L205,0 C170,180 140,320 185,460 C210,540 220,620 160,700 C110,670 60,685 0,700 Z" fill="url(#maroonVelvetLeft)"></path>
+          <path d="M50,0 C45,200 70,420 40,700" stroke="#1A0005" stroke-width="4" opacity="0.6" fill="none"></path>
+          <path d="M95,0 C85,220 120,440 85,700" stroke="#1A0005" stroke-width="4.5" opacity="0.6" fill="none"></path>
+          <path d="M140,0 C125,240 165,460 130,700" stroke="#1A0005" stroke-width="3" opacity="0.5" fill="none"></path>
+          <path d="M60,0 C55,200 80,420 50,700" stroke="#FFDF73" stroke-width="1" opacity="0.2" fill="none"></path>
+          <path d="M205,0 C170,180 140,320 185,460 C210,540 220,620 160,700" fill="none" stroke="url(#goldZariBorderL)" stroke-width="7" stroke-linecap="round"></path>
+          <path d="M198,0 C163,180 133,320 178,460 C203,540 213,620 153,700" fill="none" stroke="#AA820A" stroke-width="2" stroke-dasharray="4,4"></path>
+        </svg>
+        
+        <!-- ঝুমকা (মোবাইলে লুকানো যাতে লেখায় না লাগে, ট্যাবলেট ও ডেস্কটপে দৃশ্যমান) -->
+        <div class="jhumka-anim hidden sm:flex absolute top-[55%] right-3 md:right-5 flex-col items-center">
+          <div class="w-1 h-12 md:h-14 bg-gradient-to-b from-gold via-gold-light to-gold-dark shadow"></div>
+          <div class="w-3.5 h-3.5 md:w-4 md:h-4 rounded-full bg-gold border border-gold-light shadow-md"></div>
+          <div class="w-4 h-7 md:w-5 md:h-8 bg-gradient-to-b from-gold via-maroon-700 to-gold rounded-b-full shadow-lg border border-gold/70 -mt-0.5"></div>
+        </div>
+      </div>
+
+      <!-- ================= 5. REALISTIC LOMBA DAN PORDA (RIGHT CURTAIN) ================= -->
+      <div class="curtain-sway-right absolute top-0 right-0 w-12 sm:w-32 md:w-52 lg:w-64 h-[96%] z-25 pointer-events-none drop-shadow-[-8px_12px_16px_rgba(30,1,6,0.45)]">
+        <svg class="w-full h-full" viewBox="0 0 240 700" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="maroonVelvetRight" x1="100%" y1="0%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="#2D0108" />
+              <stop offset="20%" stop-color="#540815" />
+              <stop offset="45%" stop-color="#8A1527" />
+              <stop offset="65%" stop-color="#4A0511" />
+              <stop offset="85%" stop-color="#7B1122" />
+              <stop offset="100%" stop-color="#3A020B" />
+            </linearGradient>
+            <linearGradient id="goldZariBorderR" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#996515" />
+              <stop offset="50%" stop-color="#FFDF73" />
+              <stop offset="100%" stop-color="#996515" />
+            </linearGradient>
+          </defs>
+          <path d="M240,0 L35,0 C70,180 100,320 55,460 C30,540 20,620 80,700 C130,670 180,685 240,700 Z" fill="url(#maroonVelvetRight)"></path>
+          <path d="M190,0 C195,200 170,420 200,700" stroke="#1A0005" stroke-width="4" opacity="0.6" fill="none"></path>
+          <path d="M145,0 C155,220 120,440 155,700" stroke="#1A0005" stroke-width="4.5" opacity="0.6" fill="none"></path>
+          <path d="M100,0 C115,240 75,460 110,700" stroke="#1A0005" stroke-width="3" opacity="0.5" fill="none"></path>
+          <path d="M180,0 C185,200 160,420 190,700" stroke="#FFDF73" stroke-width="1" opacity="0.2" fill="none"></path>
+          <path d="M35,0 C70,180 100,320 55,460 C30,540 20,620 80,700" fill="none" stroke="url(#goldZariBorderR)" stroke-width="7" stroke-linecap="round"></path>
+          <path d="M42,0 C77,180 107,320 62,460 C37,540 27,620 87,700" fill="none" stroke="#AA820A" stroke-width="2" stroke-dasharray="4,4"></path>
+        </svg>
+
+        <div class="jhumka-anim hidden sm:flex absolute top-[55%] left-3 md:left-5 flex-col items-center">
+          <div class="w-1 h-12 md:h-14 bg-gradient-to-b from-gold via-gold-light to-gold-dark shadow"></div>
+          <div class="w-3.5 h-3.5 md:w-4 md:h-4 rounded-full bg-gold border border-gold-light shadow-md"></div>
+          <div class="w-4 h-7 md:w-5 md:h-8 bg-gradient-to-b from-gold via-maroon-700 to-gold rounded-b-full shadow-lg border border-gold/70 -mt-0.5"></div>
+        </div>
+      </div>
+
+      <!-- ================= 6. পর্দার ভেতরের নিরাপদ কন্টেইনার (SAFE INNER STAGE) ================= -->
+      <!-- দুই পাশের পর্দার প্রস্থ অনুযায়ী প্যাডিং (px-14 sm:px-36 md:px-56 lg:px-68) দেওয়া হয়েছে যাতে সব লেখা ও ছবি পর্দার ভেতরে থাকে -->
+      <div class="relative z-10 w-full max-w-6xl mx-auto px-14 sm:px-36 md:px-56 lg:px-68 flex flex-col items-center text-center">
+        
+        <!-- Section Heading -->
+        <div class="w-full max-w-2xl mx-auto mb-5">
+          <div class="inline-flex items-center justify-center gap-2 sm:gap-3 text-gold-dark mb-1.5">
+            <span class="text-sm sm:text-lg">🪷</span>
+            <span class="text-[11px] sm:text-xs tracking-wider sm:tracking-widest uppercase font-serifBn text-maroon-800 font-semibold">পবিত্র হোমানল ও সপ্তপদী</span>
+            <span class="text-sm sm:text-lg">🪷</span>
+          </div>
+          
+          <h2 class="text-2xl sm:text-4xl lg:text-5xl font-galada text-maroon-900 drop-shadow-sm mb-2 leading-snug">
+            সাত পাকে বাঁধা ও সিঁদুরদান
+          </h2>
+          
+          <p class="text-stone-700 text-xs sm:text-sm lg:text-base font-serifBn italic mx-auto leading-relaxed">
+            "অগ্নিং প্রদক্ষিণং কৃত্বা সপ্তপদং গমিষ্যতি" — খই পোড়ানো আর শাঁখের আওয়াজে পবিত্র অগ্নির সাক্ষী রেখে চিরবন্ধনের অঙ্গীকার।
+          </p>
+
+          <!-- Shonkho, Topor o Kolka Divider -->
+          <div class="flex items-center justify-center gap-2 sm:gap-3 my-3 sm:my-4 opacity-85">
+            <div class="w-10 sm:w-24 h-px bg-gradient-to-r from-transparent to-gold"></div>
+            <span class="text-gold-dark text-sm sm:text-base">🐚</span>
+            <span class="text-gold-dark text-base sm:text-xl">❖</span>
+            <span class="text-gold-dark text-sm sm:text-base">👑</span>
+            <div class="w-10 sm:w-24 h-px bg-gradient-to-l from-transparent to-gold"></div>
+          </div>
+        </div>
+
+        <!-- Main Image (পর্দার ভেতরে সম্পূর্ণ ফিট) -->
+        <div class="relative w-full max-w-2xl mx-auto flex justify-center items-center">
+          <div class="absolute w-52 sm:w-80 h-52 sm:h-80 rounded-full bg-gradient-to-tr from-gold/20 via-maroon-600/10 to-gold/25 blur-3xl pointer-events-none -z-10"></div>
+
+          <div class="relative w-full flex justify-center">
+            <img src="images/agni.png" 
+                alt="আদিত্য ও তৃষিতার পবিত্র বিবাহ যজ্ঞ" 
+                class="w-full h-auto object-contain drop-shadow-[0_16px_28px_rgba(70,10,20,0.25)] hover:scale-[1.02] transition-transform duration-700 ease-out" 
+                style="mask-image: linear-gradient(to bottom, black 85%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);" />
+          </div>
+        </div>
+
+        <!-- Traditional Nicher Alpana Arch Line -->
+        <div class="w-full flex justify-center mt-4 opacity-75">
+          <svg class="w-24 sm:w-32 h-5 sm:h-6 text-gold-dark" viewBox="0 0 100 20" fill="currentColor">
+            <path d="M50,2 C65,12 80,15 100,16 L100,20 L0,20 L0,16 C20,15 35,12 50,2 Z"></path>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================== ৩. শুভ ক্ষণের অপেক্ষা (কাউন্টডাউন) ======================== -->
+    <section class="py-12 sm:py-16 px-4 bg-ivory-200 border-b border-ivory-300 relative overflow-hidden">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="flex items-center justify-center gap-2 text-gold-dark mb-1">
+          <span>❖</span><span class="text-xs">✦</span><span>❖</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-galada text-maroon-800 mb-1.5">শুভ ক্ষণের অপেক্ষা</h2>
+        <p class="text-xs sm:text-base text-stone-600 font-hind mb-6 sm:mb-8">সানাইয়ের সুর বেজে ওঠার বাকি আর মাত্র</p>
+
+        <!-- কাউন্টার কার্ড গ্রিড -->
+        <div class="grid grid-cols-4 gap-2 sm:gap-5 max-w-xl mx-auto">
+          <div class="bg-white/90 border border-gold/40 rounded-xl sm:rounded-2xl p-2.5 sm:p-5 shadow-[0_8px_20px_rgba(212,175,55,0.12)] backdrop-blur-sm">
+            <div class="text-xl sm:text-4xl font-galada text-maroon-700 font-bold" id="cd-days">০০</div>
+            <div class="text-[11px] sm:text-sm font-semibold text-stone-600 mt-1">দিন</div>
+          </div>
+          <div class="bg-white/90 border border-gold/40 rounded-xl sm:rounded-2xl p-2.5 sm:p-5 shadow-[0_8px_20px_rgba(212,175,55,0.12)] backdrop-blur-sm">
+            <div class="text-xl sm:text-4xl font-galada text-maroon-700 font-bold" id="cd-hours">০০</div>
+            <div class="text-[11px] sm:text-sm font-semibold text-stone-600 mt-1">ঘণ্টা</div>
+          </div>
+          <div class="bg-white/90 border border-gold/40 rounded-xl sm:rounded-2xl p-2.5 sm:p-5 shadow-[0_8px_20px_rgba(212,175,55,0.12)] backdrop-blur-sm">
+            <div class="text-xl sm:text-4xl font-galada text-maroon-700 font-bold" id="cd-mins">০০</div>
+            <div class="text-[11px] sm:text-sm font-semibold text-stone-600 mt-1">মিনিট</div>
+          </div>
+          <div class="bg-white/90 border border-gold/40 rounded-xl sm:rounded-2xl p-2.5 sm:p-5 shadow-[0_8px_20px_rgba(212,175,55,0.12)] backdrop-blur-sm">
+            <div class="text-xl sm:text-4xl font-galada text-maroon-700 font-bold" id="cd-secs">০০</div>
+            <div class="text-[11px] sm:text-sm font-semibold text-stone-600 mt-1">সেকেন্ড</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ৪. পাত্র ও পাত্রীর সেকশন ("দুই হৃদয় এক বন্ধন") ======================== -->
+    <section class="py-16 sm:py-20 px-4 bg-ivory-100 relative">
+      <div class="max-w-5xl mx-auto text-center">
+        <div class="flex items-center justify-center gap-2 text-gold-dark mb-1">
+          <span>❖</span><span class="text-xs">✦</span><span>❖</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-galada text-maroon-800 mb-2">দুই হৃদয় এক বন্ধন</h2>
+        <p class="text-stone-600 text-xs sm:text-base max-w-md mx-auto mb-10 sm:mb-14">
+          সাত পাকে বাঁধা, এক জীবনের আশা
+        </p>
+
+        <!-- পাত্র ও পাত্রীর কার্ডস গ্রিড -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 max-w-4xl mx-auto">
+
+          <!-- পাত্র কার্ড (আদিত্য) -->
+          <div class="bg-gradient-to-b from-white to-ivory-50 rounded-3xl p-6 sm:p-8 border-2 border-gold/30 shadow-xl relative group hover:border-gold transition-all duration-300 flex flex-col justify-between">
+            <div class="corner-decor corner-tl"></div>
+            <div class="corner-decor corner-tr"></div>
+            <div class="corner-decor corner-bl"></div>
+            <div class="corner-decor corner-br"></div>
+
+            <div>
+              <div class="relative w-36 h-36 sm:w-48 sm:h-48 mx-auto mb-5 sm:mb-6">
+                <div class="absolute inset-0 rounded-full border-4 border-gold/40 p-1.5 bg-ivory-100 shadow-md">
+                  <img src="images/profile/aditya_profile.jpg" 
+                      alt="আদিত্য মণ্ডল" 
+                      class="w-full h-full object-cover rounded-full"
+                      onerror="this.src='https://placehold.co/400x400/6E0D1E/FFFFFF?text=আদিত্য+(পাত্র)'" />
+                </div>
+                <div class="absolute -bottom-2 right-1 sm:right-2 bg-maroon-800 text-gold-light border-2 border-gold rounded-full px-3 py-1 text-xs font-semibold shadow-md flex items-center gap-1">
+                  <span>👑</span> পাত্র
+                </div>
+              </div>
+
+              <h3 class="text-2xl sm:text-3xl font-galada text-maroon-900 mb-1">আদিত্য মণ্ডল</h3>
+              <p class="text-stone-600 text-xs sm:text-sm font-medium mb-6 px-2">রিসার্চ এসোসিয়েট, এম. টেক, যাদবপুর বিশ্ববিদ্যালয়</p>
+            </div>
+
+            <!-- পাত্র বোতাম -->
+            <!-- <button type="button" onclick="triggerBengaliModal('groom')" class="alpana-btn text-white w-full max-w-xs mx-auto py-3 sm:py-3.5 px-5 rounded-xl border border-gold font-hind text-sm sm:text-base font-semibold flex items-center justify-center gap-2 group cursor-pointer relative z-10">
+              <span class="corner-decor corner-tl pointer-events-none"></span>
+              <span class="corner-decor corner-br pointer-events-none"></span>
+              <svg class="w-4 h-4 text-gold group-hover:rotate-45 transition-transform pointer-events-none shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z"/>
+              </svg>
+              <span class="pointer-events-none">পাত্র পক্ষ (পরিবারবর্গ)</span>
+            </button> -->
+
+            <!-- Click Instruction -->
+            <!-- <div class="button-hint">
+                <span>👇</span>
+                <span>পরিবারের পরিচয় জানতে এখানে ক্লিক করুন</span>
+            </div> -->
+
+            <!-- পাত্র পক্ষ বাটন -->
+            <button type="button"
+                onclick="triggerBengaliModal('groom')"
+                class="alpana-btn text-white w-full max-w-xs mx-auto py-3 sm:py-3.5 px-5 rounded-xl border border-gold font-hind text-sm sm:text-base font-semibold flex items-center justify-center gap-2 group cursor-pointer relative z-10">
+
+                <span class="corner-decor corner-tl pointer-events-none"></span>
+                <span class="corner-decor corner-br pointer-events-none"></span>
+
+                <span class="text-gold text-lg click-hand">👆</span>
+
+                <span class="pointer-events-none">
+                    পাত্র পক্ষ (পরিবারবর্গ)
+                </span>
+
+                <span class="text-gold">❯</span>
+            </button>
+
+
+
+
+          </div>
+
+          <!-- পাত্রী কার্ড (তৃষিতা) -->
+          <div class="bg-gradient-to-b from-white to-ivory-50 rounded-3xl p-6 sm:p-8 border-2 border-gold/30 shadow-xl relative group hover:border-gold transition-all duration-300 flex flex-col justify-between">
+            <div class="corner-decor corner-tl"></div>
+            <div class="corner-decor corner-tr"></div>
+            <div class="corner-decor corner-bl"></div>
+            <div class="corner-decor corner-br"></div>
+
+            <div>
+              <div class="relative w-36 h-36 sm:w-48 sm:h-48 mx-auto mb-5 sm:mb-6">
+                <div class="absolute inset-0 rounded-full border-4 border-gold/40 p-1.5 bg-ivory-100 shadow-md">
+                  <img src="images/profile/trishita_profile.jpg" 
+                      alt="তৃষিতা সিন্‌হা" 
+                      class="w-full h-full object-cover rounded-full"
+                      onerror="this.src='https://placehold.co/400x400/8A1527/FFFFFF?text=তৃষিতা+(পাত্রী)'" />
+                </div>
+                <div class="absolute -bottom-2 right-1 sm:right-2 bg-maroon-800 text-gold-light border-2 border-gold rounded-full px-3 py-1 text-xs font-semibold shadow-md flex items-center gap-1">
+                  <span>👸</span> পাত্রী
+                </div>
+              </div>
+
+              <h3 class="text-2xl sm:text-3xl font-galada text-maroon-900 mb-1">তৃষিতা সিন্‌হা</h3>
+              <p class="text-stone-600 text-xs sm:text-sm font-medium mb-6 px-2">বি. এস. এন, ডায়মন্ড হারবার মেডিকেল কলেজ এন্ড হসপিটাল</p>
+            </div>
+
+            <!-- পাত্রী বোতাম -->
+            <!-- <button type="button" onclick="triggerBengaliModal('bride')" class="alpana-btn text-white w-full max-w-xs mx-auto py-3 sm:py-3.5 px-5 rounded-xl border border-gold font-hind text-sm sm:text-base font-semibold flex items-center justify-center gap-2 group cursor-pointer relative z-10">
+              <span class="corner-decor corner-tl pointer-events-none"></span>
+              <span class="corner-decor corner-br pointer-events-none"></span>
+              <svg class="w-4 h-4 text-gold group-hover:rotate-45 transition-transform pointer-events-none shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z"/>
+              </svg>
+              <span class="pointer-events-none">পাত্রী পক্ষ (পরিবারবর্গ)</span>
+            </button> -->
+
+            <!-- Click Instruction -->
+            <!-- <div class="button-hint">
+                <span>👇</span>
+                <span>পরিবারের পরিচয় জানতে এখানে ক্লিক করুন</span>
+            </div> -->
+
+            <!-- পাত্রী পক্ষ বাটন -->
+            <button type="button"
+                onclick="triggerBengaliModal('bride')"
+                class="alpana-btn text-white w-full max-w-xs mx-auto py-3 sm:py-3.5 px-5 rounded-xl border border-gold font-hind text-sm sm:text-base font-semibold flex items-center justify-center gap-2 group cursor-pointer relative z-10">
+
+                <span class="corner-decor corner-tl pointer-events-none"></span>
+                <span class="corner-decor corner-br pointer-events-none"></span>
+
+                <span class="text-gold text-lg click-hand">👆</span>
+
+                <span class="pointer-events-none">
+                    পাত্রী পক্ষ (পরিবারবর্গ)
+                </span>
+
+                <span class="text-gold">❯</span>
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- পাত্র পক্ষ মোডাল -->
+      <div id="modal-groom" onclick="if(event.target===this) dismissBengaliModal('groom')" style="display:none; position:fixed; inset:0; z-index:9999999; background:rgba(20,2,6,0.88); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); align-items:center; justify-content:center; padding:16px; opacity:0; transition:opacity 0.5s ease; perspective:1400px;">
+        <div id="card-groom" class="max-h-[90vh] overflow-y-auto" style="background:radial-gradient(circle at 50% 20%, #7d121c 0%, #300307 100%); width:100%; max-width:490px; border-radius:24px; border:2px solid #d4af37; padding:30px 22px; position:relative; box-shadow:0 35px 80px rgba(0,0,0,0.85), inset 0 0 35px rgba(212,175,55,0.22); transform:rotateX(35deg) translateY(50px) scale(0.85); opacity:0; transition:transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.7s ease;">
+          <button type="button" onclick="dismissBengaliModal('groom')" style="position:absolute; top:12px; right:16px; font-size:30px; color:#f7e7b4; background:none; border:none; cursor:pointer; line-height:1;">&times;</button>
+          
+          <div class="text-center mb-5 border-b border-dashed border-[#d4af37]/60 pb-3">
+            <span class="text-xs text-[#f9d888] tracking-widest block mb-1">॥ শুভ পরিণয় ॥</span>
+            <h3 class="font-galada text-2xl sm:text-3xl bengali-glitter-text">পাত্র পক্ষ ও পরিবারবর্গ</h3>
+          </div>
+
+          <ul class="text-left text-xs sm:text-base space-y-2.5 sm:space-y-3 font-hind text-white/95">
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পাত্র:</span>
+              <span class="bengali-glitter-text text-right">আদিত্য মন্ডল</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতা:</span>
+              <span class="bengali-glitter-text text-right">শ্রী সিজার মন্ডল</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">মাতা:</span>
+              <span class="bengali-glitter-text text-right">শ্রীমতী সুপ্রিয়া মন্ডল</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতামহ (স্বর্গীয়):</span>
+              <span class="bengali-glitter-text text-right">শ্রী জওহরলাল মন্ডল</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতামহী:</span>
+              <span class="bengali-glitter-text text-right">শ্রীমতী প্রতিভা মন্ডল</span>
+            </li>
+            <li class="flex justify-between items-start gap-2 pt-1">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পারিবারিক নিবাস:</span>
+              <span class="text-stone-200 text-xs sm:text-sm text-right">আমতলা আদর্শপল্লী, দক্ষিণ ২৪ পরগনা</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- পাত্রী পক্ষ মোডাল -->
+      <div id="modal-bride" onclick="if(event.target===this) dismissBengaliModal('bride')" style="display:none; position:fixed; inset:0; z-index:9999999; background:rgba(20,2,6,0.88); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); align-items:center; justify-content:center; padding:16px; opacity:0; transition:opacity 0.5s ease; perspective:1400px;">
+        <div id="card-bride" class="max-h-[90vh] overflow-y-auto" style="background:radial-gradient(circle at 50% 20%, #7d121c 0%, #300307 100%); width:100%; max-width:490px; border-radius:24px; border:2px solid #d4af37; padding:30px 22px; position:relative; box-shadow:0 35px 80px rgba(0,0,0,0.85), inset 0 0 35px rgba(212,175,55,0.22); transform:rotateX(35deg) translateY(50px) scale(0.85); opacity:0; transition:transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.7s ease;">
+          <button type="button" onclick="dismissBengaliModal('bride')" style="position:absolute; top:12px; right:16px; font-size:30px; color:#f7e7b4; background:none; border:none; cursor:pointer; line-height:1;">&times;</button>
+          
+          <div class="text-center mb-5 border-b border-dashed border-[#d4af37]/60 pb-3">
+            <span class="text-xs text-[#f9d888] tracking-widest block mb-1">॥ শুভ পরিণয় ॥</span>
+            <h3 class="font-galada text-2xl sm:text-3xl bengali-glitter-text">পাত্রী পক্ষ ও পরিবারবর্গ</h3>
+          </div>
+
+          <ul class="text-left text-xs sm:text-base space-y-2.5 sm:space-y-3 font-hind text-white/95">
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পাত্রী:</span>
+              <span class="bengali-glitter-text text-right">তৃষিতা সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতা:</span>
+              <span class="bengali-glitter-text text-right">শ্রী হিমাদ্রী শেখর সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">মাতা:</span>
+              <span class="bengali-glitter-text text-right">শ্রীমতী অনিমা সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতামহ (স্বর্গীয়):</span>
+              <span class="bengali-glitter-text text-right">শ্রী সুধীর সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পিতামহী (স্বর্গীয়):</span>
+              <span class="bengali-glitter-text text-right">শ্রীমতী নীহারকণা সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-center gap-2 border-b border-[#d4af37]/20 pb-2">
+              <span class="text-[#f7e7b4] font-medium shrink-0">একমাত্র বোন:</span>
+              <span class="bengali-glitter-text text-right">অর্চিতা সিন্‌হা</span>
+            </li>
+            <li class="flex justify-between items-start gap-2 pt-1">
+              <span class="text-[#f7e7b4] font-medium shrink-0">পারিবারিক নিবাস:</span>
+              <span class="text-stone-200 text-xs sm:text-sm text-right">চণ্ডী, ২নং হল্ট, দক্ষিণ ২৪ পরগনা</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ৫. অনুষ্ঠান নির্ঘণ্ট (ITINERARY TIMELINE) ======================== -->
+    <section class="py-16 sm:py-20 px-4 bg-ivory-200 relative overflow-hidden">
+      <!-- Background Biyer Rituals Watermark (Sudhu 5ti icon) -->
+      <div class="absolute inset-0 pointer-events-none overflow-hidden select-none">
+
+        <!-- ১. টোপর (Topor) - ডানপাশের উপরের দিকে -->
+        <svg class="absolute top-16 right-4 sm:right-12 w-24 h-28 sm:w-36 sm:h-40 text-maroon-800 opacity-[0.07] rotate-12" viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 12 L50 22"/>
+          <path d="M35 28 L50 14 L65 28 Z"/>
+          <path d="M30 48 L50 26 L70 48 Z"/>
+          <path d="M22 72 L50 44 L78 72 Z"/>
+          <path d="M14 96 C14 78, 86 78, 86 96 L86 106 C65 112, 35 112, 14 106 Z"/>
+          <circle cx="50" cy="60" r="3"/>
+          <circle cx="50" cy="86" r="4"/>
+          <path d="M26 96 Q50 104 74 96" stroke-dasharray="2 3"/>
+        </svg>
+
+        <!-- ২. শঙ্খ (Shankha) - বামপাশের মাঝামাঝি -->
+        <svg class="absolute top-1/2 -translate-y-1/2 -left-4 sm:left-8 w-28 h-24 sm:w-40 sm:h-32 text-maroon-800 opacity-[0.07] -rotate-12" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 45 C25 18, 65 10, 95 25 C108 32, 112 42, 102 52 C88 66, 48 68, 22 54 C14 50, 12 48, 15 45 Z"/>
+          <path d="M32 30 C45 36, 55 50, 48 61"/>
+          <path d="M52 22 C65 30, 75 46, 68 62"/>
+          <path d="M72 20 C84 28, 92 42, 86 57"/>
+          <path d="M18 46 C10 46, 6 42, 8 38 C12 34, 20 38, 24 42"/>
+        </svg>
+
+        <!-- ৩. সিঁদুর কৌটো (Sindur Kouto) - ডানপাশের মাঝামাঝি -->
+        <svg class="absolute top-1/2 translate-y-4 right-2 sm:right-14 w-20 h-24 sm:w-28 sm:h-32 text-maroon-800 opacity-[0.07] -rotate-6" viewBox="0 0 80 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 12 L40 20"/>
+          <circle cx="40" cy="10" r="3"/>
+          <path d="M22 36 C24 22, 56 22, 58 36 Z"/>
+          <line x1="18" y1="38" x2="62" y2="38"/>
+          <path d="M20 42 L60 42 L56 76 C54 84, 26 84, 24 76 Z"/>
+          <path d="M26 82 L54 82 L58 88 L22 88 Z"/>
+          <path d="M28 56 Q40 64 52 56" stroke-dasharray="2 2"/>
+          <circle cx="40" cy="52" r="2.5"/>
+        </svg>
+
+        <!-- ৪. মঙ্গল প্রদীপ (Pradeep) - নিচের বামদিকে -->
+        <svg class="absolute bottom-14 left-6 sm:left-20 w-24 h-20 sm:w-32 sm:h-28 text-maroon-800 opacity-[0.07] rotate-6" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 10 C42 22, 42 32, 50 38 C58 32, 58 22, 50 10 Z"/>
+          <path d="M50 22 C47 26, 47 32, 50 35 C53 32, 53 26, 50 22 Z"/>
+          <path d="M16 44 Q50 56 84 44 C78 66, 22 66, 16 44 Z"/>
+          <path d="M32 64 L68 64 L72 70 L28 70 Z"/>
+          <path d="M24 50 Q50 58 76 50" stroke-dasharray="2 3"/>
+        </svg>
+
+        <!-- ৫. পানপাতা ও শুভদৃষ্টি (Paan Pata) - উপরের বামদিকে -->
+        <svg class="absolute top-20 left-8 sm:left-24 w-16 h-20 sm:w-24 sm:h-28 text-maroon-800 opacity-[0.065] -rotate-12" viewBox="0 0 80 100" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 12 C12 36, 12 72, 40 88 C68 72, 68 36, 40 12 Z"/>
+          <path d="M40 14 L40 94"/>
+          <path d="M40 34 Q28 42 22 50 M40 34 Q52 42 58 50"/>
+          <path d="M40 52 Q28 60 22 68 M40 52 Q52 60 58 68"/>
+        </svg>
+
+      </div>
+      
+      <div class="max-w-4xl mx-auto relative z-10">
+        <div class="text-center mb-10 sm:mb-14">
+          <div class="flex items-center justify-center gap-2 text-gold-dark mb-1">
+            <span>❖</span><span class="text-xs">✦</span><span>❖</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-galada text-maroon-800 mb-2">অনুষ্ঠান নির্ঘণ্ট</h2>
+          <p class="text-stone-600 text-xs sm:text-base">আনন্দঘন মুহূর্তগুলোর সময়রেখা</p>
+        </div>
+
+        <!-- টাইমলাইন -->
+        <div class="relative border-l-2 border-gold/70 ml-3 sm:ml-24 md:ml-32 space-y-8 sm:space-y-10 py-2">
+
+          <!-- ১. গায়ে হলুদ -->
+          <div class="relative pl-6 sm:pl-7 group">
+            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-maroon-700 border-4 border-ivory-200 group-hover:scale-125 transition"></div>
+            <span class="text-xs font-bold text-gold-dark uppercase tracking-wider block mb-1 leading-relaxed">
+              ২৯ শে জানুয়ারী, ২০২৭ (১৪ ই মাঘ, ১৪৩৩) সকাল ৮ টা থেকে…
+            </span>
+            <h4 class="text-xl sm:text-2xl font-galada text-maroon-900">গাত্রহরিদ্রা ও নান্দীমুখ</h4>
+            <p class="text-stone-600 text-xs sm:text-sm font-hind mt-1 leading-relaxed">
+              কাঁচা হলুদের সুবাস, উলুধ্বনি ও আনন্দঘন শাঁখের আওয়াজে নবজীবনের সূচনা।
+            </p>
+          </div>
+
+          <!-- ২. শুভ বিবাহ ও শুভদৃষ্টি -->
+          <div class="relative pl-6 sm:pl-7 group">
+            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-maroon-700 border-4 border-ivory-200 group-hover:scale-125 transition"></div>
+            <span class="text-xs font-bold text-gold-dark uppercase tracking-wider block mb-1 leading-relaxed">
+              ২৯ শে জানুয়ারী, ২০২৭ (১৪ ই মাঘ, ১৪৩৩) সন্ধ্যে ৬:৩০ টা থেকে…
+              <span class="block text-maroon-800 mt-0.5">স্থান : উৎসর্গ, নিজ বাসভবন, ২নং হল্ট, দক্ষিণ ২৪ পরগনা</span>
+            </span>
+            <h4 class="text-xl sm:text-2xl font-galada text-maroon-900">শুভবিবাহ ও সিঁদুরদান</h4>
+            <p class="text-stone-600 text-xs sm:text-sm font-hind mt-1 leading-relaxed">
+              সাতপাকে বাঁধা, শুভদৃষ্টি, মালাবদল ও অগ্নিকে সাক্ষী রেখে চিরবন্ধনে আবদ্ধ হওয়া।
+            </p>
+          </div>
+
+          <!-- ৩. বৌভাত ও প্রীতিভোজ -->
+          <div class="relative pl-6 sm:pl-7 group">
+            <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-maroon-700 border-4 border-ivory-200 group-hover:scale-125 transition"></div>
+            <span class="text-xs font-bold text-gold-dark uppercase tracking-wider block mb-1 leading-relaxed">
+              ৩১ শে জানুয়ারী, ২০২৭ (১৬ ই মাঘ, ১৪৩৩) সন্ধ্যে ৫:৩০ টা থেকে…
+              <span class="block text-maroon-800 mt-0.5">স্থান : বাবা পঞ্চানন তলা, আমতলা আদর্শপল্লী, দক্ষিণ ২৪ পরগনা</span>
+            </span>
+            <h4 class="text-xl sm:text-2xl font-galada text-maroon-900">বৌভাত ও প্রীতিভোজ</h4>
+            <p class="text-stone-600 text-xs sm:text-sm font-hind mt-1 leading-relaxed">
+              ভাত-কাপড়ের দায়িত্ব গ্রহণ ও সুস্বাদু বাঙালি রাজকীয় সান্ধ্যভোজ।
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ৬. স্মৃতি ও মুহূর্ত (PHOTO GALLERY) ======================== -->
+    <section class="memory-section py-16 sm:py-20 px-4 bg-ivory-100 relative overflow-hidden">
+      <div class="absolute inset-0 alpana-pattern-top pointer-events-none opacity-30"></div>
+
+      <div class="max-w-6xl mx-auto text-center relative z-10">
+        <div class="flex items-center justify-center gap-2 text-gold-dark mb-2">
+          <span>❖</span><span class="text-xs">✦</span><span>❖</span>
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl font-galada text-maroon-800 mb-2">
+          ভালোবাসার স্মৃতি মুহূর্ত
+        </h2>
+
+        <p class="text-stone-600 text-xs sm:text-base max-w-md mx-auto mb-10 sm:mb-12">
+          কিছু অনুভূতি ফ্রেমে বন্দি, কিছু গল্প আজীবনের সাথী
+        </p>
+
+        <!-- Year Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-6">
+          <button type="button" class="memory-year-card" onclick="openMemoryGallery('2020-21')">
+            <div class="memory-cover">
+              <img src="images/cover/cover1.png" alt="2020-21 memories">
+              <div class="memory-cover-overlay"></div>
+              <div class="memory-year-content">
+                <span>OUR BEGINNING</span>
+                <h3>2020-21</h3>
+                <p>গল্পের শুরু</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="memory-year-card" onclick="openMemoryGallery('2022-23')">
+            <div class="memory-cover">
+              <img src="images/cover/cover2.png" alt="2022-23 memories">
+              <div class="memory-cover-overlay"></div>
+              <div class="memory-year-content">
+                <span>BEAUTIFUL DAYS</span>
+                <h3>2022-23</h3>
+                <p>সুন্দর কিছু মুহূর্ত</p>
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="memory-year-card" onclick="openMemoryGallery('2025-26')">
+            <div class="memory-cover">
+              <img src="images/cover/cover3.png" alt="2025-26 memories">
+              <div class="memory-cover-overlay"></div>
+              <div class="memory-year-content">
+                <span>TOGETHER FOREVER</span>
+                <h3>2025-26</h3>
+                <p>একসাথে পথচলা</p>
+              </div>
+            </div>
+          </button>
+
+          <!-- <button type="button" class="memory-year-card" onclick="openMemoryGallery('2026')">
+            <div class="memory-cover">
+              <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=600&q=85" alt="2026 memories">
+              <div class="memory-cover-overlay"></div>
+              <div class="memory-year-content">
+                <span>FOREVER STARTS</span>
+                <h3>2026</h3>
+                <p>নতুন স্বপ্নের পথে</p>
+              </div>
+            </div>
+          </button> -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== YEAR GALLERY POPUP ======================== -->
+    <div id="memoryGalleryModal" class="memory-modal" aria-hidden="true">
+      <div class="memory-modal-card">
+        <div class="memory-modal-header">
+          <div>
+            <span class="memory-small-title">OUR BEAUTIFUL MEMORIES</span>
+            <h2 class="font-galada" id="memoryModalYear">2020-21</h2>
+            <p id="memoryPhotoCount">আমাদের কিছু বিশেষ মুহূর্ত</p>
+          </div>
+
+          <button type="button" class="memory-close-btn" onclick="closeMemoryGallery()" aria-label="Close gallery">
+            &times;
+          </button>
+        </div>
+
+        <div class="memory-gold-divider"></div>
+
+        <!-- Multiple Images Grid -->
+        <div id="memoryGrid" class="memory-grid"></div>
+
+        <div class="memory-modal-footer">
+          <span>❖</span>
+          <p>প্রতিটি ছবিতে লুকিয়ে আছে এক একটি গল্প</p>
+          <span>❖</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================== ৭. ফুটার সেকশন (FOOTER) ======================== -->
+    <footer class="bg-maroon-900 text-ivory-200 py-10 sm:py-12 px-4 text-center relative border-t-2 border-gold overflow-hidden">
+      <div class="flex justify-center mb-4">
+        <div class="relative flex flex-col items-center">
+          <div class="w-3.5 h-6 bg-gradient-to-t from-gold-light via-amber-400 to-red-500 rounded-full blur-[0.5px] flame-anim shadow-[0_0_12px_#D4AF37]"></div>
+          <div class="w-10 h-3.5 bg-gradient-to-r from-amber-700 via-yellow-900 to-amber-700 rounded-b-full border border-gold/40 -mt-1 shadow-md"></div>
+        </div>
+      </div>
+
+      <h3 class="text-2xl font-galada text-gold-light mb-1">ধন্যবাদ ও শুভকামনা</h3>
+      <p class="font-serifBn text-xs sm:text-sm text-ivory-300 opacity-80 max-w-sm mx-auto mb-5">
+        মণ্ডল ও সিন্‌হা পরিবারের পক্ষ থেকে আপনাকে সাদর আমন্ত্রণ।
+      </p>
+
+      <div class="flex items-center justify-center gap-3 text-gold text-xs">
+        <span>❖</span>
+        <span>ॐ নমঃ শিবায়</span>
+        <span>❖</span>
+      </div>
+    </footer>
+
+    <!-- ======================== ALL SCRIPTS ======================== -->
+    <script>
+      // 1. পাত্র ও পাত্রী পরিবারবর্গ মোডাল লজিক
+      window.triggerBengaliModal = function(type) {
+        var modal = document.getElementById('modal-' + type);
+        var card = document.getElementById('card-' + type);
+        if (!modal || !card) return;
+
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+
+        setTimeout(function() {
+          modal.style.opacity = '1';
+          card.style.transform = 'rotateX(0deg) translateY(0px) scale(1)';
+          card.style.opacity = '1';
+        }, 20);
+      };
+
+      window.dismissBengaliModal = function(type) {
+        var modal = document.getElementById('modal-' + type);
+        var card = document.getElementById('card-' + type);
+        if (!modal || !card) return;
+
+        modal.style.opacity = '0';
+        card.style.transform = 'rotateX(35deg) translateY(50px) scale(0.85)';
+        card.style.opacity = '0';
+
+        setTimeout(function() {
+          modal.style.display = 'none';
+          document.body.style.overflow = '';
+        }, 500);
+      };
+
+      // 2. বাংলা সংখ্যা ও কাউন্টডাউন টাইমার (২৯ শে জানুয়ারী, ২০২৭)
+      function toBengaliDigits(num) {
+          const bnDigits = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+
+          return String(num).padStart(2, '0')
+              .split('')
+              .map(d => bnDigits[Number(d)])
+              .join('');
+      }
+
+      function updateCountdown() {
+
+          // Wedding date: 29 January 2027, 6:30 PM Kolkata time
+          const targetDate = new Date('2027-01-29T00:00:00+05:30');
+
+          const now = new Date();
+
+          let diff = Math.max(0, targetDate.getTime() - now.getTime());
+
+          const days = Math.floor(diff / 86400000);
+          const hours = Math.floor((diff % 86400000) / 3600000);
+          const minutes = Math.floor((diff % 3600000) / 60000);
+          const seconds = Math.floor((diff % 60000) / 1000);
+
+          document.getElementById('cd-days').textContent = toBengaliDigits(days);
+          document.getElementById('cd-hours').textContent = toBengaliDigits(hours);
+          document.getElementById('cd-mins').textContent = toBengaliDigits(minutes);
+          document.getElementById('cd-secs').textContent = toBengaliDigits(seconds);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+
+
+      // 3. মেমোরি গ্যালারি ও লাইটবক্স লজিক
+      const memoryData = {
+        "2020-21": [
+          "images/2020-21/2021_01.webp",
+          "images/2020-21/2021_02.webp",
+          "images/2020-21/2021_03.webp",
+          "images/2020-21/2021_04.webp",
+          "images/2020-21/2021_05.webp",
+          "images/2020-21/2021_06.webp"
+        ],
+        "2022-23": [
+          "images/2022-23/2022_01.webp",
+          "images/2022-23/2022_02.webp",
+          "images/2022-23/2022_03.webp",
+          "images/2022-23/2022_04.webp",
+          "images/2022-23/2022_05.webp",
+          "images/2022-23/2022_06.webp"
+        ],
+        "2025-26": [
+          "images/2025-26/2025_01.webp",
+          "images/2025-26/2025_02.webp",
+          "images/2025-26/2025_03.webp",
+          "images/2025-26/2025_04.webp",
+          "images/2025-26/2025_05.webp",
+          "images/2025-26/2025_06.webp"
+        ]
+      };
+
+      const memoryModal = document.getElementById("memoryGalleryModal");
+      let currentMemoryYear = "";
+      let currentImageIndex = 0;
+
+      function lockMemoryScroll() {
+        document.body.style.overflow = "hidden";
+        document.documentElement.style.overflow = "hidden";
+      }
+
+      function unlockMemoryScroll() {
+        const galleryOpen = memoryModal && memoryModal.classList.contains("active");
+        const lightboxOpen = document.getElementById("memoryLightbox")?.classList.contains("active");
+
+        if (!galleryOpen && !lightboxOpen) {
+          document.body.style.overflow = "";
+          document.documentElement.style.overflow = "";
+        }
+      }
+
+      function openMemoryGallery(year) {
+        if (!memoryData[year] || !memoryModal) return;
+
+        currentMemoryYear = year;
+        const grid = document.getElementById("memoryGrid");
+        const yearTitle = document.getElementById("memoryModalYear");
+        const photoCount = document.getElementById("memoryPhotoCount");
+
+        yearTitle.textContent = year;
+        photoCount.textContent = toBengaliDigits(memoryData[year].length) + " টি বিশেষ স্মৃতি";
+        grid.innerHTML = "";
+
+        memoryData[year].forEach((image, index) => {
+          const imageCard = document.createElement("div");
+          imageCard.className = "memory-gallery-item";
+          imageCard.style.animationDelay = `${index * 0.08}s`;
+          imageCard.innerHTML = `
+            <img src="${image}" alt="${year} memory ${index + 1}" loading="lazy">
+            <div class="memory-image-overlay"><span>✦</span></div>
+          `;
+          imageCard.addEventListener("click", () => openMemoryLightbox(index));
+          grid.appendChild(imageCard);
+        });
+
+        lockMemoryScroll();
+        memoryModal.classList.add("active");
+        memoryModal.setAttribute("aria-hidden", "false");
+      }
+
+      function closeMemoryGallery() {
+        if (!memoryModal) return;
+        memoryModal.classList.remove("active");
+        memoryModal.setAttribute("aria-hidden", "true");
+        closeMemoryLightbox();
+        setTimeout(unlockMemoryScroll, 350);
+      }
+
+      function createMemoryLightbox() {
+        if (document.getElementById("memoryLightbox")) return;
+
+        const lightbox = document.createElement("div");
+        lightbox.id = "memoryLightbox";
+        lightbox.className = "memory-lightbox";
+        lightbox.innerHTML = `
+          <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+          <button type="button" class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+          <div class="lightbox-content">
+            <img id="memoryLightboxImage" src="" alt="Memory photo">
+            <p id="memoryLightboxCounter"></p>
+          </div>
+          <button type="button" class="lightbox-next" aria-label="Next image">&#10095;</button>
+        `;
+
+        document.body.appendChild(lightbox);
+
+        lightbox.querySelector(".lightbox-close").addEventListener("click", closeMemoryLightbox);
+        lightbox.querySelector(".lightbox-prev").addEventListener("click", showPreviousMemory);
+        lightbox.querySelector(".lightbox-next").addEventListener("click", showNextMemory);
+        lightbox.addEventListener("click", (event) => {
+          if (event.target === lightbox) closeMemoryLightbox();
+        });
+      }
+
+      function openMemoryLightbox(index) {
+        createMemoryLightbox();
+        currentImageIndex = index;
+        const lightbox = document.getElementById("memoryLightbox");
+        lightbox.classList.add("active");
+        updateMemoryLightbox();
+      }
+
+      function updateMemoryLightbox() {
+        const images = memoryData[currentMemoryYear];
+        if (!images) return;
+
+        const image = document.getElementById("memoryLightboxImage");
+        const counter = document.getElementById("memoryLightboxCounter");
+
+        image.style.opacity = "0";
+        setTimeout(() => {
+          image.src = images[currentImageIndex];
+          image.onload = () => { image.style.opacity = "1"; };
+        }, 120);
+
+        counter.textContent = `${currentImageIndex + 1} / ${images.length}`;
+      }
+
+      function showNextMemory() {
+        const images = memoryData[currentMemoryYear];
+        if (!images) return;
+        currentImageIndex = (currentImageIndex + 1) % images.length;
+        updateMemoryLightbox();
+      }
+
+      function showPreviousMemory() {
+        const images = memoryData[currentMemoryYear];
+        if (!images) return;
+        currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+        updateMemoryLightbox();
+      }
+
+      function closeMemoryLightbox() {
+        const lightbox = document.getElementById("memoryLightbox");
+        if (!lightbox) return;
+        lightbox.classList.remove("active");
+        setTimeout(unlockMemoryScroll, 350);
+      }
+
+      // গ্লোবাল ESC ও অ্যারো কন্ট্রোল
+      document.addEventListener("keydown", function(event) {
+        const lightbox = document.getElementById("memoryLightbox");
+        if (lightbox?.classList.contains("active")) {
+          if (event.key === "ArrowRight") showNextMemory();
+          if (event.key === "ArrowLeft") showPreviousMemory();
+          if (event.key === "Escape") closeMemoryLightbox();
+          return;
+        }
+        if (event.key === "Escape") {
+          if (memoryModal?.classList.contains("active")) closeMemoryGallery();
+          window.dismissBengaliModal('groom');
+          window.dismissBengaliModal('bride');
+        }
+      });
+
+      memoryModal?.addEventListener("click", function(event) {
+        if (event.target === memoryModal) closeMemoryGallery();
+      });
+
+      /* Bengali Wedding Flying Butterflies (Bam, majh o dan—sob dike chhoriye) */
+      document.addEventListener("DOMContentLoaded", function () {
+        const container = document.getElementById("heroButterflies");
+        if (!container) return;
+
+        const isMobile = window.innerWidth <= 768;
+        const totalButterflies = isMobile ? 4 : 6;
+
+        const butterflyColors = [
+          "#F5E08A",
+          "#FFD700",
+          "#FFB6A2",
+          "#FFF0D8",
+          "#F48FB1"
+        ];
+
+        // Screen-er puro width-e (bam theke dan) somanbhabe bosanor jonno position slot
+        const positions = isMobile
+          ? [12, 38, 64, 86]          // Mobile-e 4ti projapoti (bam theke dan)
+          : [10, 26, 42, 58, 74, 88]; // Desktop-e 6ti projapoti (bam theke dan)
+
+        for (let i = 0; i < totalButterflies; i++) {
+          const butterfly = document.createElement("div");
+          butterfly.className = "hero-butterfly";
+
+          const color = butterflyColors[i % butterflyColors.length];
+          const size = (isMobile ? 16 : 20) + Math.random() * 10;
+
+          // Position ekhon sob dike chhoriye thakbe (bam-majh-dan)
+          butterfly.style.left = positions[i] + "%";
+          butterfly.style.width = size + "px";
+          butterfly.style.height = size + "px";
+
+          // Ekta dan dike, ekta bam dike bhese urbe
+          butterfly.style.animationName = (i % 2 === 0) ? "butterflyFly" : "butterflyFlyReverse";
+
+          // Urar speed dhime o smooth
+          butterfly.style.animationDuration = (22 + Math.random() * 10) + "s";
+          butterfly.style.animationDelay = (-i * 4.5) + "s";
+
+          // Danar jhaptanor speed
+          const flapSpeed = (0.65 + Math.random() * 0.25).toFixed(2);
+
+          butterfly.innerHTML = `
+            <svg class="butterfly-wings" style="animation-duration: ${flapSpeed}s" viewBox="0 0 64 64" fill="none">
+              <path d="M32 30C24 14 6 8 4 22C2 32 14 38 28 36C18 40 12 48 18 56C24 62 30 48 32 36Z" fill="${color}" opacity="0.9"/>
+              <path d="M32 30C40 14 58 8 60 22C62 32 50 38 36 36C46 40 52 48 46 56C40 62 34 48 32 36Z" fill="${color}" opacity="0.9"/>
+              <rect x="30.5" y="20" width="3" height="22" rx="1.5" fill="#540815"/>
+            </svg>
+          `;
+
+          container.appendChild(butterfly);
+        }
+      });
+    </script>
+
+</body>
+</html>
