@@ -2289,30 +2289,31 @@
       function openVenueMapModal(type) {
         const data = venueMapData[type];
         if (!data) return;
-
+      
         const modal = document.getElementById("venueMapModal");
         if (modal.parentNode !== document.body) {
           document.body.appendChild(modal);
         }
-
+      
         const side = currentLang === "bn" ? data.side_bn : data.side_en;
         const title = currentLang === "bn" ? data.title_bn : data.title_en;
         const address = currentLang === "bn" ? data.address_bn : data.address_en;
-
+      
         document.getElementById("mapModalSide").textContent = side;
         document.getElementById("mapModalTitle").textContent = title;
         document.getElementById("mapModalAddress").textContent = address;
         document.getElementById("mapModalExternalBtn").href = data.directLink;
-
+      
         modal.classList.add("active");
         document.body.style.overflow = "hidden";
-
+      
         setTimeout(() => {
           if (!venueMapInstance) {
             venueMapInstance = L.map("venueLeafletMap").setView([data.lat, data.lng], 16);
-            L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-              maxZoom: 19,
-              attribution: "© OpenStreetMap"
+            L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+              maxZoom: 20,
+              subdomains: "abcd",
+              attribution: "© OpenStreetMap © CARTO"
             }).addTo(venueMapInstance);
             venueMarker = L.marker([data.lat, data.lng]).addTo(venueMapInstance);
           } else {
